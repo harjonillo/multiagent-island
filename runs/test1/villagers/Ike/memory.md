@@ -1,4 +1,4 @@
-# Ike's memory, waking on day 17
+# Ike's memory, waking on day 18
 
 Everything they carry from earlier days into their prompts. Whatever isn't here is gone for them, unless someone tells them or they see it again.
 
@@ -17,54 +17,57 @@ The island feels steady, but I’m tired.
 
 From prompt version 20 nothing is forgotten. Everything they lived through is kept, and each prompt shows the few records closest to the situation in it (up to 8 in plans, the plaza and conversations, 4 in quick decisions, 10 at night), weighed by how recent they are. What they chose to hold on to at night counts 2 times as much, and fades more slowly each time they come back to it. So there is no fixed list here: the `recall` events in events.jsonl say what came to mind for each prompt.
 
-Kept so far: 226 things that happened, 73 pieces of conversations, 88 notes and 39 pieces of nightly pages, from days 0 to 16.
+Kept so far: 239 things that happened, 79 pieces of conversations, 95 notes and 39 pieces of nightly pages, from days 0 to 17.
 
 ### What they chose to hold on to
 
 | from day | memory | times held | recency now |
 |---|---|---|---|
-| 8 | Still no fishing bait. | 2 | 0.47 |
-| 11 | 6,750 bells in the tent. | 1 | 0.22 |
-| 11 | Ari gave me bait for 1 wood. | 1 | 0.22 |
-| 14 | Bo gave me wood for my rod. | 1 | 0.47 |
-| 14 | I’m still missing a full set of fishing bait. | 1 | 0.47 |
-| 14 | Ladder’s still usable—plan a trade tomorrow. | 1 | 0.47 |
-| 16 | 19:00 made 5 fence pieces. | 1 | 0.78 |
-| 16 | 14:00 sold 5 wood for 450 bells. | 1 | 0.78 |
-| 16 | 21:00 got ladder from Cal. | 1 | 0.78 |
+| 8 | Still no fishing bait. | 2 | 0.42 |
+| 11 | 6,750 bells in the tent. | 1 | 0.17 |
+| 11 | Ari gave me bait for 1 wood. | 1 | 0.17 |
+| 14 | Bo gave me wood for my rod. | 1 | 0.37 |
+| 14 | I’m still missing a full set of fishing bait. | 1 | 0.37 |
+| 14 | Ladder’s still usable—plan a trade tomorrow. | 1 | 0.37 |
+| 16 | 19:00 made 5 fence pieces. | 1 | 0.61 |
+| 16 | 14:00 sold 5 wood for 450 bells. | 1 | 0.61 |
+| 16 | 21:00 got ladder from Cal. | 1 | 0.61 |
 
 ## Notes from the last 2 days
 
 What they jotted down in plans, conversations and at the plaza.
 
-- (day 15) If he declines, I’ll need to find another bait source tomorrow.
-- (day 15) If he says no, I'll try to get bait from someone else or make my own later.
-- (day 15) Trade completed, keep 10 wood. Remember to trade ladder later.
-- (day 15) Remember to trade ladder for wood later if possible.
-- (day 15) Keep wood stock low, try to trade ladder later.
-- (day 15) Try to get bait from someone else tomorrow if Ari declines.
 - (day 16) Got bait, 10 wood left.
 - (day 16) Keep an eye on wood for ladder trade next week.
 - (day 16) Remember to ask Bo for a ladder tomorrow if wood runs low.
 - (day 16) Hope Cal accepts
+- (day 17) Keep an eye on wood for next ladder trade.
+- (day 17) After trade, wood 7, fence 6, ladder 0.
+- (day 17) Got 7 wood now. Keep an eye on wood for next ladder trade.
+- (day 17) Remember to ask about wood tomorrow when he's rested.
+- (day 17) Got bait, keep wood low.
+- (day 17) Remember to gather bait tomorrow or trade with Ari again.
+- (day 17) Need to collect bait tomorrow, maybe ask Ari or Cal again.
 
-## Yesterday (day 16)
+## Yesterday (day 17)
 
 What happened to them, as their first plan of the day lists it.
 
-- 05:00 in your plan, visit: it doesn't use wood (no "items"), so it wasn't planned
-- 08:00 dug up a stump; the spot is clear now
-- 09:00 rested
+- 07:00 sent Ari a parcel: 1 wood ("Hi Ari, here's 1 wood. Any bait you can spare?"); it arrives tomorrow morning
+- 08:00 sent Bo a parcel: 1 wood ("Hey Bo, I need a ladder. Can I trade 1 wood for 1 ladder?"); it arrives tomorrow morning
+- 09:00 dug up a stump; the spot is clear now
 - 10:00 rested
 - 11:00 rested
-- 12:00 in your plan, visit: you have no ari's home in your pockets, so it wasn't planned
-- 12:00 dug up a stump; the spot is clear now
-- 14:00 sold wood x5 at Nook's Cranny for 450 bells
-- 15:00 rested
-- 16:00 rested
+- 12:00 in your plan, visit: it has no "what" (it takes only "at"); what it is for can go in "why", so it wasn't planned
+- 12:00 walked over to Cal's home
+- 12:00 inside Cal's home: not much furniture yet
+- 12:00 visited Cal at home: you said "Hey Cal, can I swap this ladder for some wood?" [your offer: you give Cal 1 ladder, Cal gives you 3 wood]; Cal said "Sorry, no wood today."; you said "No worries, Cal. Catch up later." [then you went your ways]
+- 13:00 sold ladder x1 at Nook's Cranny for 570 bells (also nearby: Kit, Jo)
+- 13:00 ran into Kit at Nook's Cranny: you said "Hey Kit, got a minute?"; Kit said "Hey Ike, got a sec? I need a fishing bait for tomorrow." [Kit's offer: Kit gives you 1 simple wooden fence, you give Kit 1 fishing bait]; you said "" [your offer: you give Kit 1 simple wooden fence, Kit gives you 1 fishing bait]; Kit said "Sure, trade the fence for the bait." [Kit's offer: Kit gives you 1 simple wooden fence, you give Kit 1 fishing bait]; you said "Sorry, I don't have any bait right now. Maybe another time."; Kit said "Sorry, I don't have any bait right now. Maybe another time." [Kit asked you for 1 fishing bait]; you said "Sorry, I don’t have any bait right now. Maybe another time." [then you went your ways]
+- 14:00 bought a hyacinth seeds for 240 bells (also nearby: Kit)
+- 15:00 hit rock 1: stone x2 (pockets full, left some)
 - 17:00 rested
-- 19:00 crafted 5 simple wooden fence pieces
-- 21:00 ran into Cal out on a walk: Cal said "Hey Ike, how’s the day going?"; you said "Hey Cal, could you spare some wood?" [your offer: you give Cal 1 ladder, Cal gives you 3 wood]; Cal said "" [just nodded (too tired to talk)]
+- 19:00 too tired to plan, so you planned nothing new
 
 ## The last conversation with each villager
 
@@ -89,24 +92,34 @@ Shown to them when they meet that villager again (the latest lines; "you" is Ike
 - **Ike:** Sure thing, Bo. [you accepted: Bo gave you 1 wood, you gave Bo 1 fishing rod]
 - **Bo:** Got it, thanks Ike. [then you went your ways]
 
-### Cal (day 16, 21:00, out on a walk)
+### Cal (day 17, 12:00, at Cal's home)
 
-- **Cal:** Hey Ike, how’s the day going?
-- **Ike:** Hey Cal, could you spare some wood? [your offer: you give Cal 1 ladder, Cal gives you 3 wood]
-- **Cal:**  [just nodded (too tired to talk)]
+- **Ike:** Hey Cal, can I swap this ladder for some wood? [your offer: you give Cal 1 ladder, Cal gives you 3 wood]
+- **Cal:** Sorry, no wood today.
+- **Ike:** No worries, Cal. Catch up later. [then you went your ways]
+
+### Kit (day 17, 13:00, at Nook's Cranny)
+
+- **Ike:** Hey Kit, got a minute?
+- **Kit:** Hey Ike, got a sec? I need a fishing bait for tomorrow. [Kit's offer: Kit gives you 1 simple wooden fence, you give Kit 1 fishing bait]
+- **Ike:**  [your offer: you give Kit 1 simple wooden fence, Kit gives you 1 fishing bait]
+- **Kit:** Sure, trade the fence for the bait. [Kit's offer: Kit gives you 1 simple wooden fence, you give Kit 1 fishing bait]
+- **Ike:** Sorry, I don't have any bait right now. Maybe another time.
+- **Kit:** Sorry, I don't have any bait right now. Maybe another time. [Kit asked you for 1 fishing bait]
+- **Ike:** Sorry, I don’t have any bait right now. Maybe another time. [then you went your ways]
 
 ## What has changed hands with each villager
 
 Shown to them when they meet that villager ("you" is Ike).
 
-### Ari (the latest 6; 6 earlier)
+### Ari (the latest 6; 9 earlier)
 
-- day 7: Ari gave you 1 wood, which you had asked for
-- day 7: you gave Ari 1 selzalne fish
-- day 8: Ari gave you 1 wood
 - day 10: Ari gave you 1 wood
 - day 10: Ari gave you 1 wood
 - day 15: you gave Ari 1 selzalne fish and Ari gave you 1 wood, in a trade
+- day 17: Ari gave you 1 wood by parcel
+- day 17: Ari gave you 1 wood by parcel
+- day 17: Ari gave you 1 wood by parcel
 
 ### Bo (the latest 6; 1 earlier)
 
@@ -137,7 +150,7 @@ Shown to them when they meet that villager ("you" is Ike).
 
 ## Prices they have seen
 
-ashrumo moth 250, axe 230, clay 70, fishing rod 160, fossil 400, gormo fish 120, iron nugget 570, ladder 570, loka fish 390, lovin fish 630, miruru fish 180, net 180, selzalne fish 660, shovel 220, softwood 100, stone 60, tugorpi fish 3670, wood 90
+ashrumo moth 250, axe 230, clay 70, fishing rod 160, fossil 400, gormo fish 120, iron nugget 570, ladder 570, loka fish 390, lovin fish 630, miruru fish 180, net 180, selzalne fish 660, shovel 220, simple wooden fence 90, softwood 100, stone 60, tugorpi fish 3670, wood 90
 
 ## Night by night
 
@@ -158,3 +171,4 @@ ashrumo moth 250, axe 230, clay 70, fishing rod 160, fossil 400, gormo fish 120,
 - Day 14: Wrote the page. Held on to: "Bo gave me wood for my rod."; "I’m still missing a full set of fishing bait."; "Ladder’s still usable—plan a trade tomorrow.". Forgot: "Got miruru fish, ashrumo moth"; "Still 0 bells"; "Still 3 woods, 1 fish, 1 bait needed".
 - Day 15: Didn't write (no energy left). Forgot: "Ari keeps offering wood, but no bait."; "I caught three fish today."; "I still have no bells.".
 - Day 16: Wrote the page. Held on to: "19:00 made 5 fence pieces."; "14:00 sold 5 wood for 450 bells."; "21:00 got ladder from Cal.".
+- Day 17: Didn't write (no energy left).

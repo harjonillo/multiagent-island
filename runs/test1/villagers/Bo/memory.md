@@ -1,4 +1,4 @@
-# Bo's memory, waking on day 17
+# Bo's memory, waking on day 18
 
 Everything they carry from earlier days into their prompts. Whatever isn't here is gone for them, unless someone tells them or they see it again.
 
@@ -20,49 +20,53 @@ Sleep is thin, but I’ll keep pushing.
 
 From prompt version 20 nothing is forgotten. Everything they lived through is kept, and each prompt shows the few records closest to the situation in it (up to 8 in plans, the plaza and conversations, 4 in quick decisions, 10 at night), weighed by how recent they are. What they chose to hold on to at night counts 2 times as much, and fades more slowly each time they come back to it. So there is no fixed list here: the `recall` events in events.jsonl say what came to mind for each prompt.
 
-Kept so far: 230 things that happened, 74 pieces of conversations, 93 notes and 24 pieces of nightly pages, from days 0 to 16.
+Kept so far: 245 things that happened, 81 pieces of conversations, 100 notes and 24 pieces of nightly pages, from days 0 to 17.
 
 ### What they chose to hold on to
 
 | from day | memory | times held | recency now |
 |---|---|---|---|
-| 8 | Ladder 22 uses left, need more wood | 3 | 0.69 |
-| 11 | 28 shovel uses left | 1 | 0.22 |
-| 11 | Gus wants 1 bait from me tomorrow | 1 | 0.22 |
+| 8 | Ladder 22 uses left, need more wood | 3 | 0.65 |
+| 11 | 28 shovel uses left | 1 | 0.17 |
+| 11 | Gus wants 1 bait from me tomorrow | 1 | 0.17 |
 
 ## Notes from the last 2 days
 
 What they jotted down in plans, conversations and at the plaza.
 
-- (day 15) Remember to keep 4 wood in pocket for next trade if possible.
-- (day 15) Got 2 wood for bait. Keep 1 wood for next trade.
-- (day 15) Remember to keep 4 wood in pocket for future trades. Keep track of ladder uses.
-- (day 15) Got bait, will trade wood back next time.
 - (day 16) Keep 4 wood for future bait trade.
 - (day 16) Try to find more wood before the next trade.
 - (day 16) Keep track of wood count, trade only 1 wood to keep 4 for bait.
 - (day 16) Got selzalne, keep 4 wood for bait trade tomorrow.
 - (day 16) Keep track of wood count for next bait trade.
+- (day 17) Keep 4 wood for next bait trade, remember to trade with Dax tomorrow.
+- (day 17) Keep 4 wood for next trade.
+- (day 17) Remember to keep 4 wood for next trade.
+- (day 17) Remember to keep 4 wood for future trade.
+- (day 17) Got wood for bait, hope he gives it back. Remember to keep 4 wood for future trades.
+- (day 17) Remember to keep 4 wood for next trade.
+- (day 17) Got wood, go to Gus next
 
-## Yesterday (day 16)
+## Yesterday (day 17)
 
 What happened to them, as their first plan of the day lists it.
 
-- 07:00 crafted a shovel
-- 08:00 walked over to Dax's home (also nearby: Dax, Gus)
-- 08:00 knocked at Dax's home, but nobody answered
-- 09:00 dug up a stump; the spot is clear now (also nearby: Dax)
+- 05:00 at home: couldn't put away wood: you have none in your pockets
+- 07:00 looked for fish in the river, but there were no fish shadows in sight
+- 08:00 walked over to Fen's home
+- 08:00 knocked at Fen's home, but nobody answered
+- 09:00 fished for a small shadow in the river: it got away
 - 10:00 rested
 - 11:00 rested
-- 12:00 fished for a medium shadow in the river: caught a selzalne fish
-- 13:00 looked for fish in the river, but there were no fish shadows in sight
-- 13:00 spotted a very large fish shadow in the river (lower ground, south, near the plaza) and went after it at 14:00 instead of dig_fossil
-- 14:00 looked for fish in the river, but there were no fish shadows in sight (also nearby: Fen)
-- 14:00 ran into Fen at the river: Fen said "Hey Bo, you seen any selit fish around?"; you said "Hey Fen, got any selit fish? I can trade you a wood for one." [your offer: you give Fen 1 wood, Fen gives you 1 selit fish]; Fen said "Sure, I’ll trade you my selzalne for a wood." [Fen's offer: Fen gives you 1 selzalne fish, you give Fen 1 wood]; you said "Sure, I'll take that." [you accepted: Fen gave you 1 selzalne fish, you gave Fen 1 wood]; Fen said "Hey Bo, got any selit fish around? I could trade a wood if you need it." [Fen asked you for 1 selit fish]; you said "Sure thing, here’s a selit fish for a wood." [your offer: you give Fen 1 selit fish, Fen gives you 1 wood]; Fen said "" [just nodded (too tired to talk)]
-- 15:00 walked over to Dax's home
-- 15:00 inside Dax's home: not much furniture yet
-- 15:00 visited Dax at home: you said "" [just nodded (too tired to talk)]
-- 16:00 tried to send: you don't have all of that in your pockets any more (wood x1)
+- 12:00 walked over to Dax's home (also nearby: Gus)
+- 12:00 knocked at Dax's home, but nobody answered
+- 12:00 ran into Gus at Dax's home: you said "Hey, Gus! Got any wood to spare?"; Gus said "Sure, here's a wood." [Gus's offer: Gus gives you 1 wood, you give Gus 1 fishing bait]; you said "Hey Gus, can I trade you a selit fish for a fishing bait?"; Gus said "Sure, here's a wood. In return, can I get a fishing bait?" [Gus's offer: Gus gives you 1 wood, you give Gus 1 fishing bait]; you said "" [you asked Gus for 1 wood]; Gus said "Sure, here's a wood." [Gus's offer: Gus gives you 1 wood, you give Gus 1 fishing bait]; you said "Hey Gus, can I trade you a wood for a fishing bait?" [you tried to hand Gus 1 softwood but Gus had no room; you asked Gus for 1 fishing bait]; Gus said "Hey Bo, I’ll give you a wood if you can give me a fishing bait." [Gus handed you 1 wood; Gus asked you for 1 fishing bait]; you said "Hey Gus, can I trade you my selit fish for a fishing bait?" [you asked Gus for 1 fishing bait again, which did nothing: you had already asked]; Gus said "" [just nodded (too tired to talk)]
+- 13:00 walked over to Fen's home
+- 13:00 inside Fen's home: not much furniture yet
+- 13:00 visited Fen at home: you said "Got a selit fish for a wood?" [your offer: you give Fen 1 selit fish, Fen gives you 1 wood]; Fen said "" [just nodded (too tired to talk)]
+- 14:00 fished for a small shadow in the river: caught an ashpimi fish
+- 15:00 rested
+- 16:00 rested
 - 19:00 too tired to plan, so you planned nothing new
 
 ## The last conversation with each villager
@@ -78,20 +82,21 @@ Shown to them when they meet that villager again (the latest lines; "you" is Bo)
 
 - **Bo:**  [just nodded (too tired to talk)]
 
-### Fen (day 16, 14:00, at the river)
+### Fen (day 17, 13:00, at Fen's home)
 
-- **Fen:** Hey Bo, you seen any selit fish around?
-- **Bo:** Hey Fen, got any selit fish? I can trade you a wood for one. [your offer: you give Fen 1 wood, Fen gives you 1 selit fish]
-- **Fen:** Sure, I’ll trade you my selzalne for a wood. [Fen's offer: Fen gives you 1 selzalne fish, you give Fen 1 wood]
-- **Bo:** Sure, I'll take that. [you accepted: Fen gave you 1 selzalne fish, you gave Fen 1 wood]
-- **Fen:** Hey Bo, got any selit fish around? I could trade a wood if you need it. [Fen asked you for 1 selit fish]
-- **Bo:** Sure thing, here’s a selit fish for a wood. [your offer: you give Fen 1 selit fish, Fen gives you 1 wood]
+- **Bo:** Got a selit fish for a wood? [your offer: you give Fen 1 selit fish, Fen gives you 1 wood]
 - **Fen:**  [just nodded (too tired to talk)]
 
-### Gus (day 9, 08:00, out on a walk)
+### Gus (day 17, 12:00, at Dax's home)
 
-- **Bo:** Morning, Gus! Can I trade 3 wood for a fishing bait?
-- **Gus:** Sorry, no wood right now. [then you went your ways]
+- **Bo:** Hey Gus, can I trade you a selit fish for a fishing bait?
+- **Gus:** Sure, here's a wood. In return, can I get a fishing bait? [Gus's offer: Gus gives you 1 wood, you give Gus 1 fishing bait]
+- **Bo:**  [you asked Gus for 1 wood]
+- **Gus:** Sure, here's a wood. [Gus's offer: Gus gives you 1 wood, you give Gus 1 fishing bait]
+- **Bo:** Hey Gus, can I trade you a wood for a fishing bait? [you tried to hand Gus 1 softwood but Gus had no room; you asked Gus for 1 fishing bait]
+- **Gus:** Hey Bo, I’ll give you a wood if you can give me a fishing bait. [Gus handed you 1 wood; Gus asked you for 1 fishing bait]
+- **Bo:** Hey Gus, can I trade you my selit fish for a fishing bait? [you asked Gus for 1 fishing bait again, which did nothing: you had already asked]
+- **Gus:**  [just nodded (too tired to talk)]
 
 ### Ike (day 14, 08:00, at Ari's home)
 
@@ -132,6 +137,7 @@ Shown to them when they meet that villager ("you" is Bo).
 ### Gus
 
 - day 5: you gave Gus 1 selzalne fish
+- day 17: Gus gave you 1 wood, which you had asked for
 
 ### Ike (the latest 6; 1 earlier)
 
@@ -169,3 +175,4 @@ Shown to them when they meet that villager ("you" is Bo).
 - Day 14: Didn't write (no energy left).
 - Day 15: Didn't write (no energy left). Forgot: "Shovel uses 29 left."; "No bait yet.".
 - Day 16: Didn't write (no energy left).
+- Day 17: Didn't write (no energy left).

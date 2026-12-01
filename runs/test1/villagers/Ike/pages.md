@@ -151,3 +151,12 @@ Cal gave me a ladder for some wood—good trade.
 Still short on fishing bait for Ari; hope we can swap soon.  
 Tools are fine, but my wood stash is low; will need another ladder trade next week.  
 The island feels steady, but I’m tired.
+
+## Day 17
+
+Day 16, night.  
+Sun dipped, river hums. I cleared two stumps, sold wood, built fences.  
+Cal gave me a ladder for some wood—good trade.  
+Still short on fishing bait for Ari; hope we can swap soon.  
+Tools are fine, but my wood stash is low; will need another ladder trade next week.  
+The island feels steady, but I’m tired.

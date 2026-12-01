@@ -67,3 +67,7 @@ Day 13: The river’s wall still stands, and my pockets are full of fish but n
 ## Day 16
 
 Day 16: The river keeps its quiet rhythm, but my pockets feel emptier. I chased a small shadow at dawn, got nothing, and still have no bait. I sent Ike three parcels of wood—each a small plea—hoping he’ll reply with a hook. I caught an ashpimo, the first real catch, and a handful of selzalne that day. The tent is still a no‑storage zone, so I’m juggling every piece of wood like a puzzle. I tried to craft a log stool but short on wood; the axe is getting worn. I’ll keep asking Bo tomorrow, but the plaza feels too far for a quick visit. Still, each fish I pull up reminds me that the river’s gifts are worth the grind.
+
+## Day 17
+
+Day 17: Dawn was gray, but the river whispered its secrets again. I chased that big shadow at 08:00 and pulled a selit out—nice, but still no bait. Rested at 09:00, then another shadow at 10:00, tugorpi landed. After a quick lunch I tried to hit Ike’s door—no answer, so I sent a letter: “Got any bait?” hoping he’ll send one tomorrow. I sold everything I had at Nook’s for 29,090 bells—money feels good, but I’m still empty on the hook. Kit at the cranny just nodded; he’s too tired. Tonight the tent stays empty, only bells in my pockets. I’ll keep asking Bo tomorrow and keep an eye on the plaza for any bait signs.

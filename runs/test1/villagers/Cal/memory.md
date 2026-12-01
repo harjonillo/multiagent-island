@@ -1,57 +1,63 @@
-# Cal's memory, waking on day 17
+# Cal's memory, waking on day 18
 
 Everything they carry from earlier days into their prompts. Whatever isn't here is gone for them, unless someone tells them or they see it again.
 
 ## The page
 
-Private and free-form; it replaces the one before and is in every prompt they get. Last written on the night of day 15.
+Private and free-form; it replaces the one before and is in every prompt they get. Last written on the night of day 17.
 
-Day 15, 02 h.  
-The bridge still feels like a stone’s throw away; 750/98000 bells is a long way. I tried to stash my catch but my tent is a hole‑in‑the‑wall. Still no word from Dax—maybe he’s busy or the island’s quiet. I knocked at Ike and Kit, but they’re off. I offered Tom a house loan; maybe that’ll get him to help. I’m stuck with 100 bells, no new gear, and a full fishing net. My only plan: ask Dax for wood, trade selzalne for softwood, and see if anyone can swap a ladder for Fen. The island feels smaller each day.
+Day 17, 23 h.  
+The pond’s big shadow still lures me, but my pockets are full and my tent is a hole in a wall. I finally met Ike – he offered a ladder for 3 wood, but I’m out of wood and still waiting on Fen’s reply. I sent him 3 softwood, hoping to trade for that ladder. Dax’s wood still missing, and the bridge feels farther each day. I’m running low on bells and tools, but the map is still useful. I’ll keep fishing for the lovin and moitbas, maybe get a good catch to trade. The island feels small, but I’m learning to move with it.
 
 ## Things they remember
 
 From prompt version 20 nothing is forgotten. Everything they lived through is kept, and each prompt shows the few records closest to the situation in it (up to 8 in plans, the plaza and conversations, 4 in quick decisions, 10 at night), weighed by how recent they are. What they chose to hold on to at night counts 2 times as much, and fades more slowly each time they come back to it. So there is no fixed list here: the `recall` events in events.jsonl say what came to mind for each prompt.
 
-Kept so far: 264 things that happened, 62 pieces of conversations, 78 notes and 27 pieces of nightly pages, from days 0 to 16.
+Kept so far: 277 things that happened, 64 pieces of conversations, 82 notes and 30 pieces of nightly pages, from days 0 to 17.
 
 ### What they chose to hold on to
 
 | from day | memory | times held | recency now |
 |---|---|---|---|
-| 11 | Dax unresponsive today. | 1 | 0.22 |
-| 11 | Got an ashrumo moth; trade for softwood. | 1 | 0.22 |
-| 11 | Need more softwood for bridge and future trades. | 1 | 0.22 |
-| 15 | Bridge: 750/98000 | 1 | 0.61 |
-| 15 | Dax: wood & softwood trade | 1 | 0.61 |
-| 15 | Fen: ladder request pending | 1 | 0.61 |
+| 11 | Dax unresponsive today. | 1 | 0.17 |
+| 11 | Got an ashrumo moth; trade for softwood. | 1 | 0.17 |
+| 11 | Need more softwood for bridge and future trades. | 1 | 0.17 |
+| 15 | Bridge: 750/98000 | 1 | 0.47 |
+| 15 | Dax: wood & softwood trade | 1 | 0.47 |
+| 15 | Fen: ladder request pending | 1 | 0.47 |
+| 17 | Fen’s ladder request pending. | 1 | 0.78 |
+| 17 | Ike’s ladder offer – need 3 wood. | 1 | 0.78 |
+| 17 | Still lack Dax’s wood. | 1 | 0.78 |
 
 ## Notes from the last 2 days
 
 What they jotted down in plans, conversations and at the plaza.
 
-- (day 15) Keep an eye on Dax tomorrow for wood. Remember the ladder request from Fen.
-- (day 15) Try to get a ladder tomorrow from someone else or trade.
 - (day 16) Keep an eye on Dax tomorrow for wood. Fen’s ladder still pending.
 - (day 16) Rest and plan to ask Dax for wood tomorrow. Keep an eye on Fen’s ladder request.
+- (day 17) Keep track of ladder offer, maybe trade back later
+- (day 17) Remember to ask Fen for ladder next day.
+- (day 17) Remember to gather wood tomorrow and maybe trade with Dax.
+- (day 17) Tomorrow, check for Fen's reply. Also ask Ike for wood if possible.
 
-## Yesterday (day 16)
+## Yesterday (day 17)
 
 What happened to them, as their first plan of the day lists it.
 
-- 07:00 sent Dax a parcel: 1 selzalne fish ("Can I trade a selzalne for a wood?"); it arrives tomorrow morning
-- 07:00 spotted a very large fish shadow in the pond (lower ground, southeast, near rock 1) and went after it at 08:00 instead of contribute_bridge (bells: 100)
-- 08:00 fished for a very large shadow in the pond: caught a lovin fish
-- 08:00 spotted a very large fish shadow in the pond (lower ground, southeast, near rock 1) and went after it at 09:00 instead of visit (who: Ike)
-- 09:00 tried to fish: pockets full
+- 05:00 in your plan, visit: "Dax's home" isn't one of "at": Ari's home | Ike's home | Kit's home, so it wasn't planned
+- 07:00 sent Fen a letter: "Do you have a ladder?"; it arrives tomorrow morning
+- 07:00 spotted a very large fish shadow in the pond (lower ground, southeast, near rock 6) and went after it at 08:00 instead of visit (who: Ike, for: Trade ladder for wood)
+- 08:00 tried to fish: fished for a very large shadow in the pond: caught a lovin fish, but with your pockets full you let it go
+- 08:00 spotted a small fish shadow in the pond (lower ground, southeast, near rock 1) and went after it at 09:00 instead of send (to: Fen, items: {'softwood': 3}, note: Do you have a ladder?, for: Ask for ladder)
+- 09:00 tried to fish: fished for a small shadow in the pond: caught a moitbas fish, but with your pockets full you let it go
 - 10:00 rested
 - 11:00 rested
-- 12:00 tried to propose_bridge: there's no stretch of river narrow enough for a bridge within 8 steps of here (lower ground, east), away from other bridges and stairs; the nearest you can walk to is about 22 steps away (lower ground, southeast)
-- 13:00 put 100 bells toward the bridge to the north bank (850/98000)
-- 14:00 sent Fen a letter: "Do you have a ladder for the cliffs?"; it arrives tomorrow morning
+- 12:00 Ike visited you at home: Ike said "Hey Cal, can I swap this ladder for some wood?" [Ike's offer: Ike gives you 1 ladder, you give Ike 3 wood]; you said "Sorry, no wood today."; Ike said "No worries, Cal. Catch up later." [then you went your ways]
+- 14:00 rested
 - 15:00 rested
 - 16:00 rested
-- 21:00 ran into Ike out on a walk: you said "Hey Ike, how’s the day going?"; Ike said "Hey Cal, could you spare some wood?" [Ike's offer: Ike gives you 1 ladder, you give Ike 3 wood]; you said "" [just nodded (too tired to talk)]
+- 17:00 rested
+- 19:00 sent Fen a parcel: 3 softwood ("Please give me a ladder, I'll trade 3 softwood"); it arrives tomorrow morning
 
 ## The last conversation with each villager
 
@@ -77,11 +83,11 @@ Shown to them when they meet that villager again (the latest lines; "you" is Cal
 - **Cal:** Sure, here's the selit fish. [you accepted: Fen gave you 1 selzalne fish, you gave Fen 1 selit fish; your offer: you give Fen 1 selit fish, Fen gives you 1 selzalne fish, but you had no selit fish, so there was no offer]
 - **Fen:** Hey Cal, could you spare a ladder for the cliffs? [Fen asked you for 1 ladder; then you went your ways]
 
-### Ike (day 16, 21:00, out on a walk)
+### Ike (day 17, 12:00, at Cal's home)
 
-- **Cal:** Hey Ike, how’s the day going?
-- **Ike:** Hey Cal, could you spare some wood? [Ike's offer: Ike gives you 1 ladder, you give Ike 3 wood]
-- **Cal:**  [just nodded (too tired to talk)]
+- **Ike:** Hey Cal, can I swap this ladder for some wood? [Ike's offer: Ike gives you 1 ladder, you give Ike 3 wood]
+- **Cal:** Sorry, no wood today.
+- **Ike:** No worries, Cal. Catch up later. [then you went your ways]
 
 ### Jo (day 13, 10:00, at the rocks)
 
@@ -151,3 +157,4 @@ Shown to them when they meet that villager ("you" is Cal).
 - Day 14: Didn't write (no energy left).
 - Day 15: Wrote the page. Held on to: "Bridge: 750/98000"; "Dax: wood & softwood trade"; "Fen: ladder request pending".
 - Day 16: Didn't write (no energy left).
+- Day 17: Wrote the page. Held on to: "Fen’s ladder request pending."; "Ike’s ladder offer – need 3 wood."; "Still lack Dax’s wood.".

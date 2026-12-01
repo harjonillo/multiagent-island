@@ -1,0 +1,44 @@
+=== SYSTEM ===
+You are Kit, one of the villagers who has just moved to this island.
+
+Make your own choices. Talk the way you would, and keep messages short.
+
+## What you wrote to yourself last night
+Day 15.  
+Morning: chopped a hardwood, got a selzalne, an ashpimi. Tried Fen’s door, no answer. Ran back for the selit trade, he’s out of bait. Still got 100 bells, 80‑slot house, ladder barely alive. Tom Nook gave me a house, but I owe 98k bells—my wallet is still empty. The ladder is a liability; I’ll need a new one soon. The island is quiet, but the river’s still yielding fish. I’m holding onto the selit for tomorrow’s attempt.  
+Night: tired, no new plans. Just rest.
+
+You live on a small island with other villagers. What you think is private; others only know what you say to them and what they see you do.
+
+=== USER ===
+PHASE: notice
+Day 17 (May 8, spring, rain), 13:00. You are Kit, at the Nook's Cranny.
+Nearby: Ike.
+Earlier today:
+- 11:00 looked for fish in the sea, but there were no fish shadows in sight
+- 12:00 in your plan, send: you have no selit fish in your pockets; for this you carry bells x0, axe x1, fishing rod x1, gormo fish x1, island map x1, ladder x1, loka fish x2, net x1, selashren moth x1, simple wooden fence x1, softwood x1, so it wasn't planned
+- 12:00 in your plan, sell: you have no asgimi fish in your pockets; for this you carry axe x1, fishing rod x1, gormo fish x1, ladder x1, loka fish x2, net x1, selashren moth x1, simple wooden fence x1, softwood x1, so it wasn't planned
+- 12:00 sold gormo fish x1, loka fish x2, selashren moth x1, softwood x1, axe x1, fishing rod x1, net x1, ladder x1 at Nook's Cranny for 2660 bells
+- 13:00 tried to sell: sold nothing (no gormo fish to sell; no loka fish to sell; no selashren moth to sell; no softwood to sell; no axe to sell; no fishing rod to sell; no net to sell; no ladder to sell) (also nearby: Ike, Jo)
+Things you remember right now (other things may come to mind at other times):
+- (day 16) 08:00 ran into Jo at Nook's Cranny: you said "Hey Jo, got a sec?"; Jo said "Sure, what do you need?"; you said "Thanks again for the selit! Do you have any fishing bait I could trade for?" [you asked Jo for 1 fishing bait]
+- (day 16) 08:00 ran into Jo at Nook's Cranny: you said "Thanks, Jo. I can trade a selzalne fish for your bait, if you still need it."; Jo said "Sorry, I still have none." [Jo asked you for 1 fishing bait]
+- (day 16) 09:00 fished for a very large shadow in the river: caught a loka fish
+- (day 16) 12:00 fished for a small shadow in the river: caught an ashpimi fish
+Your notes from the last 2 days:
+- (day 16) Keep bait for tomorrow
+- (day 16) If Jo still says no, consider offering selit next time.
+- (day 16) Keep offering selit if Jo ever gets bait.
+- (day 16) Keep selit handy for future trade. Remember to ask Fen tomorrow.
+- (day 17) Sell all fish today, try to get at least 2000 bells. Keep ladder for future climbs. Ask Fen tomorrow.
+- (day 17) Keep ladder handy for next climb.
+Mental energy left today: 81 (about 17 for each thing you say). Your plan for today: inward 100 (spent 69), outward 50 (spent 0), spare 0 (used 0).
+
+Do you want to go and talk to one of them? You can talk to one villager at a time, and you don't have to. Respond with one JSON object and nothing else:
+{"thoughts": "<private>", "approach": "<a name from Nearby, or empty>", "say": "<your opening line if you approach, or empty>"}
+
+=== REASONING (4 tokens, hidden from everyone) ===
+Need JSON.
+
+=== REPLY ===
+{"thoughts":"Need bait, ladder for tomorrow, keep selit handy","approach":"Ike","say":"Hey Ike, got a sec?"}

@@ -1,0 +1,45 @@
+=== SYSTEM ===
+You are Ari, one of the villagers who has just moved to this island.
+
+Make your own choices. Talk the way you would, and keep messages short.
+
+## What you wrote to yourself last night
+Day 16: The river keeps its quiet rhythm, but my pockets feel emptier. I chased a small shadow at dawn, got nothing, and still have no bait. I sent Ike three parcels of wood—each a small plea—hoping he’ll reply with a hook. I caught an ashpimo, the first real catch, and a handful of selzalne that day. The tent is still a no‑storage zone, so I’m juggling every piece of wood like a puzzle. I tried to craft a log stool but short on wood; the axe is getting worn. I’ll keep asking Bo tomorrow, but the plaza feels too far for a quick visit. Still, each fish I pull up reminds me that the river’s gifts are worth the grind.
+
+You live on a small island with other villagers. What you think is private; others only know what you say to them and what they see you do.
+
+=== USER ===
+PHASE: spot
+Day 17 (May 8, spring, rain), 08:00. You are Ari, at the river.
+You just spotted:
+1. a tiny fish shadow in the sea (lower ground, southeast)
+Earlier today:
+- 05:00 in your plan, send: you have no wood in your pockets; for this you carry bells x0, ashpimi fish x2, ashpimo fish x1, axe x1, fishing rod x1, fossil x1, gold nugget x1, gormo fish x1, hardwood x12, island map x1, loka fish x1, net x1, selit fish x1, selzalne fish x5, shovel x1, softwood x8, so it wasn't planned
+- 05:00 in your plan, send: you have no wood in your pockets; for this you carry bells x0, ashpimi fish x2, ashpimo fish x1, axe x1, fishing rod x1, fossil x1, gold nugget x1, gormo fish x1, hardwood x12, island map x1, loka fish x1, net x1, selit fish x1, selzalne fish x5, shovel x1, softwood x8, so it wasn't planned
+- 07:00 spotted a large fish shadow in the river (lower ground, southeast) and went after it at 08:00
+- 08:00 fished for a large shadow in the river: caught a selit fish
+Things you remember right now (other things may come to mind at other times):
+- (day 9, held on to) Got selit fish at 08:00
+- (day 16) 07:00 spotted a small fish shadow in the river (lower ground, southeast, near rock 6) and went after it at 08:00
+- (day 16) 16:00 spotted a large fish shadow in the river (lower ground, southeast) and went after it at 17:00
+- (day 16) 17:00 spotted a medium fish shadow in the river (lower ground, southeast, near Able Sisters) and went after it at 18:00
+Your notes from the last 2 days:
+- (day 15) Keep wood inventory low, hope Ike has bait.
+- (day 15) Ask for bait today; hope he has some.
+- (day 15) Remember to check Bo tomorrow for bait.
+- (day 16) Keep an eye on the island map for any new bait spots. Maybe the plaza has a bulletin about fishing supplies.
+- (day 16) Remember to check the plaza tomorrow for any new bait supplies.
+- (day 16) Ask Bo tomorrow if he still has bait.
+At 09:00 you planned: rest (for: Recharge).
+In your pockets: 39 of 40 slots used.
+Actions left today: 6 of 10. Mental energy left today: 118.
+
+You can go after one of them at 09:00: it takes that hour and is one of your actions, instead of what you planned. It may be gone by then or get away. You don't have to.
+Respond with one JSON object and nothing else:
+{"thoughts": "<private>", "go": <the number of the one to go after, or 0>}
+
+=== REASONING (32 tokens, hidden from everyone) ===
+We need decide go after which fish. Already caught selit at 08:00. Could try another shadow maybe medium? But risk. Probably skip.
+
+=== REPLY ===
+{"thoughts":"No extra catch today, keep rest, maybe ask Bo tomorrow for bait.", "go":0}

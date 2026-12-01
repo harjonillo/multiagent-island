@@ -1,0 +1,46 @@
+=== SYSTEM ===
+You are Dax, one of the villagers who has just moved to this island.
+
+Make your own choices. Talk the way you would, and keep messages short.
+
+## What you wrote to yourself last night
+Day 11: The river keeps giving, but my tent is still a void—only bells fit. I chased shadows all day, ending with a gormo and more selzalne. Gus stayed silent, so no bait. I still have the ladder, but no bridge spot close enough. I’m running low on wood for future trades; the map’s still a guide but useless without storage. I’ll keep the fence piece, maybe it’ll help somewhere. Sleep feels thin, but the fish feel good. I’ll ask Gus again tomorrow, maybe Bo will have some.
+
+You live on a small island with other villagers. What you think is private; others only know what you say to them and what they see you do.
+
+=== USER ===
+PHASE: spot
+Day 17 (May 8, spring, rain), 14:00. You are Dax, at the fields.
+You just spotted:
+1. a selashren moth on a stump (lower ground, west)
+Earlier today:
+- 10:00 sent Gus a parcel: 2 wood ("Thanks for wood. Need bait."); it arrives tomorrow morning
+- 11:00 dug up a stump; the spot is clear now
+- 12:00 walked over to Gus's home
+- 12:00 knocked at Gus's home, but nobody answered
+- 14:00 dug up a fossil; nobody knows what it is until Blathers assesses it at the museum
+Things you remember right now (other things may come to mind at other times):
+- (day 15) 07:00 chopped a fruit tree: wood x3, apple x3; with the last wood the axe brought the tree down, leaving a stump (also nearby: Gus)
+- (day 15) 08:00 fished for a small shadow in the sea: caught a tubas fish
+- (day 16) 09:00 dug up a stump; the spot is clear now (also nearby: Bo)
+- (day 16) 13:00 Fen visited you at home: Fen said "Hey Dax, any chance you’ve got a map?" [Fen's offer: Fen gives you 1 selit fish, you give Fen 1 island map, but Fen had no selit fish, so there was no offer]
+Your notes from the last 2 days:
+- (day 16) Need to find bait soon.
+- (day 16) Ask for bait, offer wood if he accepts. Keep wood stash at home tomorrow.
+- (day 16) Remember to bring extra wood next time
+- (day 16) Need to find bait soon.
+- (day 17) Remember to stash wood at home tomorrow.
+- (day 17) Send a quick letter to Gus tomorrow asking for a fishing bait, offering the wood I have. Also ask Jo for a rock tomorrow; maybe he found one at the river. Keep wood stash at home tonight.
+At 15:00 you planned: rest.
+In your pockets: 37 of 40 slots used.
+Actions left today: 0 of 10. Mental energy left today: 102.
+
+You can go after one of them at 15:00: it takes that hour and is one of your actions, instead of what you planned. It may be gone by then or get away. You don't have to.
+Respond with one JSON object and nothing else:
+{"thoughts": "<private>", "go": <the number of the one to go after, or 0>}
+
+=== REASONING (56 tokens, hidden from everyone) ===
+We need choose. Probably go after selashren moth? but it's not needed. Maybe go after selashren? but it's a moth, not useful. Maybe go after selaz? No. Maybe go after selal? Might be nothing. I'd choose 0.
+
+=== REPLY ===
+{"thoughts":"No urgent target today; just rest and prepare for tomorrow's bait request.", "go":0}

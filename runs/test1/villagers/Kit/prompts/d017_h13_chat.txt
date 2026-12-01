@@ -1,0 +1,104 @@
+=== SYSTEM ===
+You are Kit, one of the villagers who has just moved to this island.
+
+Make your own choices. Talk the way you would, and keep messages short.
+
+## What you wrote to yourself last night
+Day 15.  
+Morning: chopped a hardwood, got a selzalne, an ashpimi. Tried Fen’s door, no answer. Ran back for the selit trade, he’s out of bait. Still got 100 bells, 80‑slot house, ladder barely alive. Tom Nook gave me a house, but I owe 98k bells—my wallet is still empty. The ladder is a liability; I’ll need a new one soon. The island is quiet, but the river’s still yielding fish. I’m holding onto the selit for tomorrow’s attempt.  
+Night: tired, no new plans. Just rest.
+
+## Your island
+You live on a small island with 9 other villagers. Everyone shares what the island has.
+
+How it works:
+- A new day starts at 05:00. Each action takes one hour, and you can do 10 a day. The rest of your waking time is free: you can be at home, out for a walk, or at the plaza. You can't do anything while you're asleep. Whoever gets somewhere first gets what is there.
+- You plan at 05:00, 12:00, 19:00, each time for the hours until the next planning time.
+- The plaza is open all day. Going there isn't an action, but it takes that hour. There you can read the bulletin board, post on it and take your posts down, and send letters and parcels, which arrive the next morning. Trades happen in person, when you meet someone.
+- Only what is in your pockets goes with you: when you're out, that is all you can use, give, sell or trade. Bells and things you keep at home stay there (things only if your home has storage). When you plan at home you can put things away or take them out, which takes no time, and crafting at home can use what you keep there.
+- When you are near another villager, you can go and talk to them. Talking costs no action.
+- Tom Nook and Isabelle are at Resident Services, Timmy and Tommy run Nook's Cranny, the Able Sisters sell clothes, and Blathers runs the museum. You can ask any of them what they do.
+- The facts in Isabelle's morning announcements are kept in the Island 101, the same for everyone. You can open it when you plan, at the plaza or in a conversation; opening it takes no time and no mental energy.
+- You have 150 points of mental energy a day, back each morning, spent inwardly (planning, thinking, your private page at night) or outwardly (conversations, the plaza, letters and posts). Each morning you split them; the split is a plan, not a limit, and what's left over is spare. With none left you can't plan, talk or write until morning, and you carry on with your plan. A plan costs 24 points, whatever its length.
+- What you think and the notes you keep are private. Others only learn what you tell them, what they see you doing nearby, and public records: the museum, the bulletin board, the bridge fund and Isabelle's announcements. You decide what to share, with whom, and whether to be honest about it.
+
+=== USER ===
+PHASE: encounter
+Day 17 (May 8, spring, rain), 13:00. You are Kit.
+You are usually up from 07:00 to 00:00.
+Bells: 17250 in your wallet. Loan owed to Tom Nook: 98000. Home: house lower ground, centre (site-6), neighbors: Fen. Carrying 2/40 items.
+At home (0/80 slots): 0 bells
+Inside your home (0/12): nothing yet
+Open requests: you want 1 fishing bait from Jo (until day 18); Jo wants 1 fishing bait from you (until day 18)
+Recipes you know: campfire (wood x3; you have none); clay furnace (clay x6, iron nugget x2; you have none); iron garden bench (iron nugget x3, hardwood x4; you have none); shovel (hardwood x5; you have none); simple wooden fence (wood x3; you have none; you carry 1 simple wooden fence)
+Nook's Cranny buys at (prices you've heard): ashpimi fish 120, axe 230, fishing rod 160, gormo fish 120, hardwood 90, ladder 570, loka fish 390, net 180, selashren moth 520, selit fish 410, selzalne fish 660, shovel 220, simple wooden fence 90, softwood 100, tugorpi fish 3670, vaulting pole 230, wood 90
+Nook's Cranny today (08:00-22:00), prices in bells:
+- things: sapling 640, hyacinth seeds 240, tulip seeds 240, ceiling fan 4600, simple wooden fence 100, garden lantern 2200
+- tools, ready to use (30 uses each): shovel 880, axe 920, fishing rod 640, net 720, ladder 2280, vaulting pole 920, stone axe 600
+- recipe cards: shovel recipe 200 (you know it), axe recipe 200, fishing rod recipe 200, net recipe 200, ladder recipe 200, vaulting pole recipe 200, stone axe recipe 200, wooden bookshelf recipe 800
+Able Sisters today (09:00-21:00), clothes: raincoat 1600, kimono 4800, denim jacket 2200, bowler hat 900
+Things you remember right now (other things may come to mind at other times):
+- (day 13, held on to) Propose stairs to Tom Nook.
+- (day 15) 12:00 in your plan, 29 (sell at Nook's Cranny): it needs "items": {"<thing>": <how many>}, so it wasn't planned
+- (day 15) 14:00 Tom Nook upgraded you to a house (storage 80); you now owe 98000 bells
+- (day 15) 16:00 inside Fen's home: not much furniture yet
+- (day 15) 16:00 visited Fen at home: you said "Hey Fen, can we do the selit for bait again?" [your offer: you give Fen 1 selit fish, Fen gives you 1 fishing bait]; Fen said "Sorry, I’ve run out of bait."
+- (day 16) 08:00 sold hardwood x3, wood x2 at Nook's Cranny for 450 bells (also nearby: Jo)
+- (day 16) 08:00 ran into Jo at Nook's Cranny: you said "Hey Jo, got a sec?"; Jo said "Sure, what do you need?"; you said "Thanks again for the selit! Do you have any fishing bait I could trade for?" [you asked Jo for 1 fishing bait]
+- (day 16) 08:00 ran into Jo at Nook's Cranny: Jo said "Sure, I could use a fishing bait. Got any to spare?" [Jo asked you for 1 fishing bait]
+Your notes from the last 2 days:
+- (day 15) Keep the ladder handy for next climb.
+- (day 15) Keep the other selit for tomorrow. Also remember to bring ladder next time.
+- (day 15) No trade today, keep selit for tomorrow.
+- (day 16) Keep the ladder handy for tomorrow’s climb. Maybe I can trade the selit for bait if Fen has any.
+- (day 16) Remember to ask Fen tomorrow for selit trade again.
+- (day 16) Keep bait for tomorrow
+- (day 16) If Jo still says no, consider offering selit next time.
+- (day 16) Keep offering selit if Jo ever gets bait.
+- (day 16) Keep selit handy for future trade. Remember to ask Fen tomorrow.
+- (day 17) Sell all fish today, try to get at least 2000 bells. Keep ladder for future climbs. Ask Fen tomorrow.
+- (day 17) Keep ladder handy for next climb.
+Getting around: You are at lower ground, southeast. You carry: ladder. Cliffs need a ladder and the river needs a vaulting pole (or a bridge).
+Your island map:
+- northwest: the middle cliff and the top cliff; beach; rocks 4; 1 fruit tree, 1 hardwood tree
+- north: the middle cliff and the top cliff; beach; river; rocky shore; 2 fruit trees
+- northeast: the middle cliff and the top cliff; beach; rocks 3
+- west: lower ground and the middle cliff; beach; homes: Dax, Gus, Jo; rocks 2; 2 fruit trees
+- centre: lower ground and the middle cliff; river; buildings: Resident Services, museum; homes: Fen, Kit
+- east: lower ground and the middle cliff; beach; homes: Cal, Ike; 2 fruit trees
+- southwest: lower ground; beach; river; homes: Bo
+- south: lower ground; beach; river; buildings: plaza, Nook's Cranny, Able Sisters, airport; homes: Eli
+- southeast: lower ground; beach; pond; river; homes: Ari; rocks 1, 5, 6
+The Island 101 (closed): 18 of Isabelle's morning facts so far. To read it, reply with only {"open": "island 101"}; you'll be asked this again with it open.
+
+So far today you:
+- 05:00 in your plan, visit: "Nook's Cranny" isn't one of "at": Ari's home | Bo's home | Cal's home | Dax's home | Fen's home | Gus's home | Ike's home | Jo's home, so it wasn't planned
+- 08:00 sold selit fish x2, selzalne fish x8, ashpimi fish x3, gormo fish x2, tugorpi fish x2 at Nook's Cranny for 14040 bells
+- 08:00 spotted a large fish shadow in the river (lower ground, south, near Nook's Cranny) and went after it at 09:00 instead of sell (shop: cranny, items: {'loka fish': 2}, for: More cash)
+- 09:00 fished for a small shadow in the river: caught a gormo fish
+- 09:00 spotted a small fish shadow in the river (lower ground, southeast, near rock 6) and went after it at 10:00 instead of fish (where: river, for: Try for bait)
+- 10:00 fished for a medium shadow in the river: it got away
+- 10:00 spotted a tiny fish shadow in the sea (lower ground, southeast) and went after it at 11:00 instead of fish (where: river, for: More fish)
+- 11:00 looked for fish in the sea, but there were no fish shadows in sight
+- 12:00 in your plan, send: you have no selit fish in your pockets; for this you carry bells x0, axe x1, fishing rod x1, gormo fish x1, island map x1, ladder x1, loka fish x2, net x1, selashren moth x1, simple wooden fence x1, softwood x1, so it wasn't planned
+- 12:00 in your plan, sell: you have no asgimi fish in your pockets; for this you carry axe x1, fishing rod x1, gormo fish x1, ladder x1, loka fish x2, net x1, selashren moth x1, simple wooden fence x1, softwood x1, so it wasn't planned
+- 12:00 sold gormo fish x1, loka fish x2, selashren moth x1, softwood x1, axe x1, fishing rod x1, net x1, ladder x1 at Nook's Cranny for 2660 bells
+- 13:00 tried to sell: sold nothing (no gormo fish to sell; no loka fish to sell; no selashren moth to sell; no softwood to sell; no axe to sell; no fishing rod to sell; no net to sell; no ladder to sell) (also nearby: Ike, Jo)
+
+You ran into Ike at Nook's Cranny. So far:
+Ike: Hey Kit, got a minute?
+
+Reply, or say nothing to end it. "leave": true ends it after this line.
+One or two sentences, the way you'd really talk. Only Ike hears it.
+Each line costs about 17 mental energy; you have 73 left today.
+You can also give Ike something from your pockets now ("send", with its "items"), ask Ike for something ("ask"; open until they give or trade it, up to 3 days), or offer a trade ("trade": what you give Ike and what Ike gives you; it happens only if Ike accepts, both at once). Leave any empty ({}).
+Trade offers left in this conversation (from either of you): 3 of 3.
+In your pockets right now: 17250 bells, island map x1, simple wooden fence x1
+Respond with one JSON object and nothing else:
+{"thoughts": "<your private reasoning; nobody else sees it>", "say": "<what you say, or empty>", "send": {} or {"action": "send", "items": {"<item or bells>": <qty>}}, "ask": {} or {"<item or bells>": <qty>}, "trade": {} or {"you give Ike": {"<item or bells>": <qty>}, "Ike gives you": {"<item or bells>": <qty>}}, "leave": true | false, "note": "<optional private note to your future self>"}
+
+=== REASONING (4 tokens, hidden from everyone) ===
+Need respond.
+
+=== REPLY ===
+{"thoughts":"I need a fishing bait for tomorrow. Ike has a lot of fish, maybe he has bait? I can offer my simple fence for a bait. I have 17250 bells, map, fence. I don't want to lose the fence. Offer fence for bait.", "say":"Hey Ike, got a sec? I need a fishing bait for tomorrow.", "send":{},"ask":{},"trade":{"you give Ike":{"simple wooden fence":1},"Ike gives you":{"fishing bait":1}}, "leave":false, "note":"If Ike refuses, maybe ask Jo or Fen next time."}

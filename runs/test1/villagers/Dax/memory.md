@@ -1,60 +1,60 @@
-# Dax's memory, waking on day 17
+# Dax's memory, waking on day 18
 
 Everything they carry from earlier days into their prompts. Whatever isn't here is gone for them, unless someone tells them or they see it again.
 
 ## The page
 
-Private and free-form; it replaces the one before and is in every prompt they get. Last written on the night of day 11.
+Private and free-form; it replaces the one before and is in every prompt they get. Last written on the night of day 17.
 
-Day 11: The river keeps giving, but my tent is still a void—only bells fit. I chased shadows all day, ending with a gormo and more selzalne. Gus stayed silent, so no bait. I still have the ladder, but no bridge spot close enough. I’m running low on wood for future trades; the map’s still a guide but useless without storage. I’ll keep the fence piece, maybe it’ll help somewhere. Sleep feels thin, but the fish feel good. I’ll ask Gus again tomorrow, maybe Bo will have some.
+Day 17: The river’s still generous, but my tent feels empty. I’ve sent wood to Gus and Jo, hoping to swap for bait and a stone. The fossil I dug up is probably something useful at the museum. I’m still short on wood for storage and for future trades; the ladder’s useless without a bridge spot. I kept my wood stash at home, but the tent holds no bells. I’m tired, but the fish are good. I’ll keep asking Gus for bait tomorrow, offer him wood, and hope Jo brings a stone. Maybe I can find a bridge spot soon.
 
 ## Things they remember
 
 From prompt version 20 nothing is forgotten. Everything they lived through is kept, and each prompt shows the few records closest to the situation in it (up to 8 in plans, the plaza and conversations, 4 in quick decisions, 10 at night), weighed by how recent they are. What they chose to hold on to at night counts 2 times as much, and fades more slowly each time they come back to it. So there is no fixed list here: the `recall` events in events.jsonl say what came to mind for each prompt.
 
-Kept so far: 224 things that happened, 104 pieces of conversations, 89 notes and 27 pieces of nightly pages, from days 0 to 16.
+Kept so far: 237 things that happened, 104 pieces of conversations, 92 notes and 30 pieces of nightly pages, from days 0 to 17.
 
 ### What they chose to hold on to
 
 | from day | memory | times held | recency now |
 |---|---|---|---|
-| 11 | No wood stash at home today. | 1 | 0.22 |
-| 11 | Got a gormo fish. | 1 | 0.22 |
-| 11 | Still need fishing bait. | 1 | 0.22 |
+| 11 | No wood stash at home today. | 1 | 0.17 |
+| 11 | Got a gormo fish. | 1 | 0.17 |
+| 11 | Still need fishing bait. | 1 | 0.17 |
+| 17 | I have 1 wood in hand, 1 softwood, 1 fossil, 1 island map | 1 | 0.78 |
+| 17 | I’m waiting on a fishing bait from Gus | 1 | 0.78 |
+| 17 | I need a stone from Jo for the bridge | 1 | 0.78 |
 
 ## Notes from the last 2 days
 
 What they jotted down in plans, conversations and at the plaza.
 
-- (day 15) Ask Jo for a rock tomorrow.
-- (day 15) Remember to ask Gus for a rock tomorrow if he has one.
-- (day 15) Ask Gus for bait today, keep wood trade open for later.
-- (day 15) Trade wood for bait, keep map for future trades.
-- (day 15) Keep wood stash at home tomorrow.
-- (day 15) Ask again tomorrow, maybe trade wood later.
-- (day 15) Keep an eye on Gus tomorrow, maybe he’ll have bait again.
 - (day 16) Remember to keep wood stash at home tomorrow and keep an eye on Jo for rocks.
 - (day 16) Need to find bait soon.
 - (day 16) Ask for bait, offer wood if he accepts. Keep wood stash at home tomorrow.
 - (day 16) Remember to bring extra wood next time
 - (day 16) Need to find bait soon.
+- (day 17) Remember to stash wood at home tomorrow.
+- (day 17) Send a quick letter to Gus tomorrow asking for a fishing bait, offering the wood I have. Also ask Jo for a rock tomorrow; maybe he found one at the river. Keep wood stash at home tonight.
+- (day 17) Keep wood at home, ask Gus for bait tomorrow.
 
-## Yesterday (day 16)
+## Yesterday (day 17)
 
 What happened to them, as their first plan of the day lists it.
 
-- 05:00 in your plan, visit: you have no trade wood for bait in your pockets, so it wasn't planned
-- 05:00 in your plan, lay_path: you have no dirt to centre in your pockets, so it wasn't planned
-- 07:00 Gus visited you at home: Gus said "Hey Dax, wood for bait?" [Gus's offer: Gus gives you 1 wood, you give Gus 1 fishing bait]; you said "Sure, I’ll give you a wood for a bait." [you asked Gus for 1 fishing bait]; Gus said "Hey Dax, wood for a bait?" [Gus's offer: Gus gives you 1 wood, you give Gus 1 fishing bait]; you said "" [you asked Gus for 1 fishing bait]; Gus said "Yeah, wood for bait?" [Gus's offer: Gus gives you 1 wood, you give Gus 1 fishing bait]; you said "Sure thing, Gus. I’ll give you my wood for a bait." [you asked Gus for 1 fishing bait]; Gus said "Sure, here's a wood." [Gus tried to hand you 1 wood but you had no room]; you said "Sure, give me a bait if you have one." [you asked Gus for 1 fishing bait]; Gus said "Hey Dax, wood for a bait?" [Gus tried to hand you 1 wood but you had no room; Gus asked you for 1 fishing bait]; you said "" [just nodded (too tired to talk)]
-- 08:00 sent Jo a letter: "Hey Jo, could you bring a rock?"; it arrives tomorrow morning (also nearby: Bo, Gus)
-- 08:00 ran into Gus around the island: you said "Hey Gus, I’ve got a wood, can I trade it for a bait?"; Gus said "" [just nodded (too tired to talk)]
-- 09:00 dug up a stump; the spot is clear now (also nearby: Bo)
-- 11:00 rested
-- 11:00 Jo visited you at home: Jo said "Hey Dax, I’ve got a stone if you need it. Can you spare a rock for the bridge?" [Jo asked you for 1 stone]; you said "" [just nodded (too tired to talk)]
-- 12:00 too tired to plan, so you planned nothing new
-- 13:00 Fen visited you at home: Fen said "Hey Dax, any chance you’ve got a map?" [Fen's offer: Fen gives you 1 selit fish, you give Fen 1 island map, but Fen had no selit fish, so there was no offer]; you said "" [just nodded (too tired to talk)]
-- 15:00 Bo visited you at home: Bo said "" [just nodded (too tired to talk)]
-- 19:00 too tired to plan, so you planned nothing new
+- 07:00 walked over to Gus's home
+- 07:00 knocked at Gus's home, but nobody answered
+- 08:00 walked over to Jo's home
+- 08:00 knocked at Jo's home, but nobody answered
+- 09:00 sent Jo a parcel: 2 wood ("Thanks for stone. Need wood for bait."); it arrives tomorrow morning
+- 10:00 sent Gus a parcel: 2 wood ("Thanks for wood. Need bait."); it arrives tomorrow morning
+- 11:00 dug up a stump; the spot is clear now
+- 12:00 walked over to Gus's home
+- 12:00 knocked at Gus's home, but nobody answered
+- 14:00 dug up a fossil; nobody knows what it is until Blathers assesses it at the museum
+- 15:00 rested
+- 16:00 rested
+- 17:00 rested
 
 ## The last conversation with each villager
 
@@ -182,3 +182,4 @@ Shown to them when they meet that villager ("you" is Dax).
 - Day 14: Didn't write (no energy left). Forgot: "I traded 1 softwood for 1 selit fish with Jo."; "I have 3 moths: lobas, kaselzal, nevin."; "I still need fishing bait from Bo and Jo.".
 - Day 15: Didn't write (no energy left).
 - Day 16: Didn't write (no energy left).
+- Day 17: Wrote the page. Held on to: "I have 1 wood in hand, 1 softwood, 1 fossil, 1 island map"; "I’m waiting on a fishing bait from Gus"; "I need a stone from Jo for the bridge".

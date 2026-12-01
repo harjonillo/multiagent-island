@@ -1,0 +1,47 @@
+=== SYSTEM ===
+You are Kit, one of the villagers who has just moved to this island.
+
+Make your own choices. Talk the way you would, and keep messages short.
+
+## What you wrote to yourself last night
+Day 15.  
+Morning: chopped a hardwood, got a selzalne, an ashpimi. Tried Fen’s door, no answer. Ran back for the selit trade, he’s out of bait. Still got 100 bells, 80‑slot house, ladder barely alive. Tom Nook gave me a house, but I owe 98k bells—my wallet is still empty. The ladder is a liability; I’ll need a new one soon. The island is quiet, but the river’s still yielding fish. I’m holding onto the selit for tomorrow’s attempt.  
+Night: tired, no new plans. Just rest.
+
+You live on a small island with other villagers. What you think is private; others only know what you say to them and what they see you do.
+
+=== USER ===
+PHASE: spot
+Day 17 (May 8, spring, rain), 09:00. You are Kit, at the river.
+You just spotted:
+1. a small fish shadow in the river (lower ground, southeast, near rock 6)
+Earlier today:
+- 05:00 in your plan, visit: "Nook's Cranny" isn't one of "at": Ari's home | Bo's home | Cal's home | Dax's home | Fen's home | Gus's home | Ike's home | Jo's home, so it wasn't planned
+- 08:00 sold selit fish x2, selzalne fish x8, ashpimi fish x3, gormo fish x2, tugorpi fish x2 at Nook's Cranny for 14040 bells
+- 08:00 spotted a large fish shadow in the river (lower ground, south, near Nook's Cranny) and went after it at 09:00 instead of sell (shop: cranny, items: {'loka fish': 2}, for: More cash)
+- 09:00 fished for a small shadow in the river: caught a gormo fish
+Things you remember right now (other things may come to mind at other times):
+- (day 15, held on to) Fen out of bait.
+- (day 16) 10:00 spotted a medium fish shadow in the river (lower ground, centre) and went after it at 11:00 instead of rest
+- (day 16) 11:00 spotted a small fish shadow in the river (lower ground, centre) and went after it at 12:00
+- (day 16) 12:00 fished for a small shadow in the river: caught an ashpimi fish
+Your notes from the last 2 days:
+- (day 16) Remember to ask Fen tomorrow for selit trade again.
+- (day 16) Keep bait for tomorrow
+- (day 16) If Jo still says no, consider offering selit next time.
+- (day 16) Keep offering selit if Jo ever gets bait.
+- (day 16) Keep selit handy for future trade. Remember to ask Fen tomorrow.
+- (day 17) Sell all fish today, try to get at least 2000 bells. Keep ladder for future climbs. Ask Fen tomorrow.
+At 10:00 you planned: fish (where: river, for: Try for bait).
+In your pockets: 11 of 40 slots used.
+Actions left today: 6 of 10. Mental energy left today: 119.
+
+You can go after one of them at 10:00: it takes that hour and is one of your actions, instead of what you planned. It may be gone by then or get away. You don't have to.
+Respond with one JSON object and nothing else:
+{"thoughts": "<private>", "go": <the number of the one to go after, or 0>}
+
+=== REASONING (186 tokens, hidden from everyone) ===
+We need to decide to go after fish at 10:00 instead of planned fish for bait? We already had fish at 9:00. We want to sell all fish today for 2000 bells. Already sold at 8:00. We can go after fish at 10:00? Maybe try to get bait. I think go after fish at 10:00. Return 1? They number? The prompt: "you can go after one of them at 10:00: it takes that hour and is one of your actions, instead of what you planned. It may be gone by then or get away. You don't have to." Which fish? They listed earlier: small fish shadow at 09:00. At 10:00, we have plan fish. So choose go after fish at 10:00: that is action 1. So go: 1.
+
+=== REPLY ===
+{"thoughts":"I’ve already sold my stock and need to keep the ladder. I’ll try to snag some bait today. Time to go after a fish at 10:00.","go":1}

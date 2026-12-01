@@ -1,18 +1,18 @@
 # Kit's assets
 
-## At the end of day 16
+## At the end of day 17
 
-- Bells with them: 550
+- Bells with them: 16,610
 - Bells at home: 0
 - Loan from Tom Nook: 98,000
 - Home: a house in lower ground, centre (storage for 80 items)
-- Pockets (27 of 40 slots, worth 16,670 at Nook's Cranny): ashpimi fish x3, axe x1, fishing rod x1, gormo fish x2, island map x1, ladder x1, loka fish x2, net x1, selashren moth x1, selit fish x2, selzalne fish x8, simple wooden fence x1, softwood x1, tugorpi fish x2
+- Pockets (3 of 40 slots, worth 310 at Nook's Cranny): island map x1, sapling x1, simple wooden fence x1
 - Kept at home (worth 0): nothing
-- Tools, uses so far: axe 2, fishing rod 21, ladder 25, net 2
+- Tools, uses so far: axe 2, fishing rod 23, ladder 25, net 2
 - Wearing: nothing special
 - Furniture inside: none
 - Recipes known: campfire, clay furnace, iron garden bench, shovel, simple wooden fence
-- Net worth (bells and things at Cranny prices, less the loan): -80,780
+- Net worth (bells and things at Cranny prices, less the loan): -81,080
 
 ## Day by day
 
@@ -37,3 +37,4 @@ At the end of each day. Worth is at Nook's Cranny prices.
 | 14 | 100 | 0 | 25 | 15,550 | 0 | tent | 0 | 15,650 |
 | 15 | 100 | 0 | 30 | 16,610 | 0 | house | 98,000 | -81,290 |
 | 16 | 550 | 0 | 27 | 16,670 | 0 | house | 98,000 | -80,780 |
+| 17 | 16,610 | 0 | 3 | 310 | 0 | house | 98,000 | -81,080 |

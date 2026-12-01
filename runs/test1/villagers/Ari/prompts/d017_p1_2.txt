@@ -1,0 +1,188 @@
+=== SYSTEM ===
+You are Ari, one of the villagers who has just moved to this island.
+
+Make your own choices. Talk the way you would, and keep messages short.
+
+## What you wrote to yourself last night
+Day 16: The river keeps its quiet rhythm, but my pockets feel emptier. I chased a small shadow at dawn, got nothing, and still have no bait. I sent Ike three parcels of wood—each a small plea—hoping he’ll reply with a hook. I caught an ashpimo, the first real catch, and a handful of selzalne that day. The tent is still a no‑storage zone, so I’m juggling every piece of wood like a puzzle. I tried to craft a log stool but short on wood; the axe is getting worn. I’ll keep asking Bo tomorrow, but the plaza feels too far for a quick visit. Still, each fish I pull up reminds me that the river’s gifts are worth the grind.
+
+## Your island
+You live on a small island with 9 other villagers. Everyone shares what the island has.
+
+How it works:
+- A new day starts at 05:00. Each action takes one hour, and you can do 10 a day. The rest of your waking time is free: you can be at home, out for a walk, or at the plaza. You can't do anything while you're asleep. Whoever gets somewhere first gets what is there.
+- You plan at 05:00, 12:00, 19:00, each time for the hours until the next planning time.
+- The plaza is open all day. Going there isn't an action, but it takes that hour. There you can read the bulletin board, post on it and take your posts down, and send letters and parcels, which arrive the next morning. Trades happen in person, when you meet someone.
+- Only what is in your pockets goes with you: when you're out, that is all you can use, give, sell or trade. Bells and things you keep at home stay there (things only if your home has storage). When you plan at home you can put things away or take them out, which takes no time, and crafting at home can use what you keep there.
+- When you are near another villager, you can go and talk to them. Talking costs no action.
+- Tom Nook and Isabelle are at Resident Services, Timmy and Tommy run Nook's Cranny, the Able Sisters sell clothes, and Blathers runs the museum. You can ask any of them what they do.
+- The facts in Isabelle's morning announcements are kept in the Island 101, the same for everyone. You can open it when you plan, at the plaza or in a conversation; opening it takes no time and no mental energy.
+- You have 150 points of mental energy a day, back each morning, spent inwardly (planning, thinking, your private page at night) or outwardly (conversations, the plaza, letters and posts). Each morning you split them; the split is a plan, not a limit, and what's left over is spare. With none left you can't plan, talk or write until morning, and you carry on with your plan. A plan costs 24 points, whatever its length.
+- What you think and the notes you keep are private. Others only learn what you tell them, what they see you doing nearby, and public records: the museum, the bulletin board, the bridge fund and Isabelle's announcements. You decide what to share, with whom, and whether to be honest about it.
+
+Actions. Each takes one hour. When you plan, you get a list of the actions you can do then, worked out from what you carry, your bells, where you can get to with the tools you carry, and opening hours; you plan by naming actions from it. An action shows up on your list once you have what it needs. Every kind there is, and what it needs:
+- mine a rock, dig for fossils, dig for manila clams on the beach, dig up a stump: a shovel
+- break a rock: a shovel, and an apple in your pockets, which you eat first
+- chop wood: an axe or a stone axe (the axe brings a tree down when it takes its last wood); shake a fruit tree: one with fruit on it
+- fish: a fishing rod (fishing bait makes a fish appear); catch bugs: a net
+- beachcomb
+- plant: a sapling, an apple or flower seeds; put furniture or fencing outside, fence off your home, pick up what you put out; lay or take up a path
+- craft (at home): a recipe you know and what it needs; put furniture inside your home or take it out; put on clothes you carry
+- visit another villager at their home
+- send another villager a letter, things from your pockets, or both, from wherever you are: it arrives the next morning
+- Nook's Cranny (Timmy and Tommy): sell, buy things, tools and recipe cards; the Able Sisters: buy clothes; the museum (Blathers): donate, assess fossils; Resident Services (Tom Nook, Isabelle): upgrade your home, pay your loan, put bells toward the bridge, set an island ordinance, move your home; ask any of them what they do and what it costs
+- rest; call the Rescue Service (only when you can't get home with the tools you carry; once a day)
+- propose a bridge across the river or stairs up a cliff, where you stand: nothing in your pockets. A bridge is 3 tiles wide; stairs, 2 wide and 4 long, let anyone climb that cliff without a ladder. From the moment one is proposed nothing can be planted or put where it goes. Each is built once 98000 bells are donated at Resident Services; the island can have 10 in all, the bridge to the north bank included, and you one proposal still being funded at a time
+Gathering anything needs room in your pockets. Not actions: talking, giving and trading happen when you meet someone (visit them to meet on purpose), and you walk wherever an action takes you. You can also spend a free hour at the plaza, which isn't one of your actions: the bulletin board, letters and parcels are there.
+Tools: a ladder climbs one cliff up or down and a vaulting pole jumps across the river; you use one you carry whenever your way needs it.
+
+=== USER ===
+PHASE: plan
+Day 17 (May 8, spring, rain), 12:00. You are Ari.
+You are usually up from 07:00 to 00:00.
+Bells: 200 in your wallet. Home: tent lower ground, southeast (site-14), no neighbors yet. Carrying 40/40 items.
+Tools you carry: shovel (27 uses left), axe (20 uses left), fishing rod (17 uses left), net (30 uses left)
+Other things you carry: hardwood x12, softwood x8, gormo fish x1, fossil x1, loka fish x1, island map x1, selzalne fish x5, selit fish x2, ashpimi fish x2, gold nugget x1, ashpimo fish x1, tugorpi fish x1
+At home (a tent holds only bells): 0 bells
+Inside your home (0/6): nothing yet
+Open requests: you want 1 fishing bait from Ike (until day 17)
+Recipes you know: brick oven (clay x8, stone x4; you have none); log stool (wood x3; you have none); shovel (hardwood x5; 12 in pockets; you carry 1 shovel); simple wooden fence (wood x3; you have none); stone lion-dog (stone x10; you have none)
+Nook's Cranny buys at (prices you've heard): none yet
+Museum: fish 2/19 (ashpimi fish, selit fish); bugs 0/16 (none); fossils 1/12 (tuashne fossil); donated by Dax 1, Fen 1, Kit 1
+Bridges and stairs: bridge to the north bank: 850/98000 bells raised; stairs up to the top cliff (north) (proposed by Kit): 0/98000 bells raised; bridge across the river (lower ground, southwest) (proposed by Dax): 0/98000 bells raised; bridge across the river (lower ground, southeast) (proposed by Bo): 0/98000 bells raised. 4 of 10 so far
+Nook's Cranny today (08:00-22:00), prices in bells:
+- things: sapling 640 (a young tree: plant it and it's a hardwood tree in 5 days), hyacinth seeds 240 (flower seeds: plant them and hyacinths grow), tulip seeds 240 (flower seeds: plant them and tulips grow), ceiling fan 4600 (furniture, indoors only), simple wooden fence 100 (fencing, one piece per tile), garden lantern 2200 (furniture)
+- tools, ready to use (30 uses each): shovel 880, axe 920, fishing rod 640, net 720, ladder 2280, vaulting pole 920, stone axe 600
+- recipe cards (a card teaches you to craft the thing yourself, as often as you like; buy one as "<thing> recipe"): shovel recipe 200 (you know it), axe recipe 200, fishing rod recipe 200, net recipe 200, ladder recipe 200, vaulting pole recipe 200, stone axe recipe 200, wooden bookshelf recipe 800
+Able Sisters today (09:00-21:00), clothes: raincoat 1600, kimono 4800, denim jacket 2200, bowler hat 900
+Things you remember right now (other things may come to mind at other times):
+- (day 9, held on to) Got selit fish at 08:00
+- (day 13, held on to) Ike offered wood for bait, I declined【150 words】
+- (day 14, held on to) 09:00 visited Bo at home: you said "Hey Bo, I’ve got a wood for you—any bait you can spare?" [your offer: you give Bo 1 wood, Bo gives you 1 fishing bait]; Bo said "Thanks, Ari." [then you went your w
+- (day 15) 07:00 ran into Ike at Ari's home: you said "Sure thing, Ike! Here’s a wood for that fish." [you accepted: Ike gave you 1 selzalne fish, you gave Ike 1 wood; your offer: you give Ike 1 wood, Ike gives you 1 selzalne fish]
+- (day 15) 07:00 ran into Ike at Ari's home: Ike said "Hey Ari, can I swap a wood for a fishing bait?" [Ike asked you for 1 fishing bait]; you said "I can swap 1 wood for a fishing bait, if you have one." [you asked Ike for 1 fishing bait]
+- (day 15) 07:00 spotted a medium fish shadow in the river (lower ground, southeast, near rock 6) and went after it at 08:00
+- (day 15) 08:00 tried to fish: pockets full
+- (day 16, held on to) No fishing bait yet, still waiting for Bo or Ike.
+Your notes from the last 2 days:
+- (day 15) Keep track of wood inventory after trade.
+- (day 15) Trade one wood for selzalne fish. Still need bait. Ask Bo tomorrow.
+- (day 15) Remember to follow up with Bo tomorrow if I still don't get bait.
+- (day 15) Keep wood inventory low, hope Ike has bait.
+- (day 15) Ask for bait today; hope he has some.
+- (day 15) Remember to check Bo tomorrow for bait.
+- (day 16) Keep an eye on the island map for any new bait spots. Maybe the plaza has a bulletin about fishing supplies.
+- (day 16) Remember to check the plaza tomorrow for any new bait supplies.
+- (day 16) Ask Bo tomorrow if he still has bait.
+Getting around: You are at lower ground, southeast. You carry: no ladder or vaulting pole. Cliffs need a ladder and the river needs a vaulting pole (or a bridge).
+Rocks: 1 (lower ground, southeast, about 17 steps); 2 (lower ground, west, out of reach without a vaulting pole); 3 (the top cliff, northeast, out of reach without a ladder); 4 (the middle cliff, northwest, out of reach without a ladder and a vaulting pole); 5 (lower ground, southeast, about 20 steps); 6 (lower ground, southeast, about 7 steps)
+Buildings: Resident Services (about 49 steps); plaza (out of reach without a vaulting pole); museum (out of reach without a vaulting pole); Nook's Cranny (about 34 steps); Able Sisters (out of reach without a vaulting pole)
+Trees around here (southeast): none
+Your island map:
+- northwest: the middle cliff and the top cliff; beach; rocks 4; 1 fruit tree, 1 hardwood tree
+- north: the middle cliff and the top cliff; beach; river; rocky shore; 2 fruit trees
+- northeast: the middle cliff and the top cliff; beach; rocks 3
+- west: lower ground and the middle cliff; beach; homes: Dax, Gus, Jo; rocks 2; 2 fruit trees
+- centre: lower ground and the middle cliff; river; buildings: Resident Services, museum; homes: Fen, Kit
+- east: lower ground and the middle cliff; beach; homes: Cal, Ike; 2 fruit trees
+- southwest: lower ground; beach; river; homes: Bo
+- south: lower ground; beach; river; buildings: plaza, Nook's Cranny, Able Sisters, airport; homes: Eli
+- southeast: lower ground; beach; pond; river; homes: Ari; rocks 1, 5, 6
+The Island 101 (closed): 18 of Isabelle's morning facts so far. To read it, reply with only {"open": "island 101"}; you'll be asked this again with it open.
+You spotted today:
+- 07:00 a medium fish shadow in the river (lower ground, southeast, near rock 6)
+- 07:00 a large fish shadow in the river (lower ground, southeast)
+- 08:00 a tiny fish shadow in the sea (lower ground, southeast)
+- 09:00 a large fish shadow in the river (lower ground, southeast, near rock 6)
+- 11:00 a large fish shadow in the river (lower ground, southeast, near rock 6)
+Mental energy left today: 102 of 150. Your plan for today: inward 24 (spent 48: 24 more than planned, from your spare), outward 126 (spent 0), spare 0 (used 24). Typical costs: a plan 24, noticing someone 6, one thing you say in a conversation 17, a turn at the plaza 20, writing at night 12; longer replies cost more.
+
+Yesterday you:
+- 05:00 in your plan, visit: you have no ike's home in your pockets, so it wasn't planned
+- 05:00 in your plan, ask: "Ike's home" isn't one of "at": Tom Nook | Isabelle | Timmy and Tommy, so it wasn't planned
+- 05:00 at home: couldn't take out wood: there is none at home
+- 07:00 spotted a small fish shadow in the river (lower ground, southeast, near rock 6) and went after it at 08:00
+- 08:00 looked for fish in the river, but there were no fish shadows in sight
+- 09:00 sent Ike a parcel: 1 wood ("Please give me a fishing bait if you have one."); it arrives tomorrow morning
+- 10:00 tried to craft: not enough materials for log stool; short wood x1
+- 11:00 rested
+- 12:00 at home: couldn't put away wood: your tent has no room for things
+- 12:00 sent Ike a parcel: 1 wood ("Please give me a fishing bait if you have one."); it arrives tomorrow morning
+- 16:00 spotted a large fish shadow in the river (lower ground, southeast) and went after it at 17:00
+- 17:00 fished for a medium shadow in the river: caught an ashpimo fish
+- 17:00 spotted a medium fish shadow in the river (lower ground, southeast, near Able Sisters) and went after it at 18:00
+- 18:00 looked for fish in the river, but there were no fish shadows in sight
+- 19:00 sent Ike a parcel: 1 wood ("Please give me a fishing bait if you have one."); it arrives tomorrow morning
+- 20:00 tried to send: you don't have all of that in your pockets any more (wood x1)
+- 21:00 rested
+
+So far today you:
+- 05:00 in your plan, send: you have no wood in your pockets; for this you carry bells x0, ashpimi fish x2, ashpimo fish x1, axe x1, fishing rod x1, fossil x1, gold nugget x1, gormo fish x1, hardwood x12, island map x1, loka fish x1, net x1, selit fish x1, selzalne fish x5, shovel x1, softwood x8, so it wasn't planned
+- 05:00 in your plan, send: you have no wood in your pockets; for this you carry bells x0, ashpimi fish x2, ashpimo fish x1, axe x1, fishing rod x1, fossil x1, gold nugget x1, gormo fish x1, hardwood x12, island map x1, loka fish x1, net x1, selit fish x1, selzalne fish x5, shovel x1, softwood x8, so it wasn't planned
+- 07:00 spotted a large fish shadow in the river (lower ground, southeast) and went after it at 08:00
+- 08:00 fished for a large shadow in the river: caught a selit fish
+- 09:00 rested
+- 09:00 spotted a large fish shadow in the river (lower ground, southeast, near rock 6) and went after it at 10:00 instead of rest (for: Recharge)
+- 10:00 fished for a large shadow in the river: caught a tugorpi fish
+- 11:00 rested
+
+You noticed today:
+(nothing)
+
+Unread letters:
+(none)
+
+What you can do between 12:00 and 18:00, with what you carry and where you can get to (each takes one hour). Each line is an action and what it takes: "items" from your pockets, where it's done ("at"), and which one ("what"):
+In your pockets (the only things that can go in "items"): ashpimi fish x2, ashpimo fish x1, axe x1, fishing rod x1, fossil x1, gold nugget x1, gormo fish x1, hardwood x12, island map x1, loka fish x1, net x1, selit fish x2, selzalne fish x5, shovel x1, softwood x8, tugorpi fish x1; 200 bells in your wallet
+- lay_path. also "style": dirt | stone | brick | sand | terracotta (or leave it out for dirt), "tiles": exactly which tiles, each as steps from where you stand when the hour comes (north is up the map): [{"east": 2, "south": 1}, ...], any within 8 steps of you, which is as far as you see
+- craft. at: home. what: shovel
+- visit. at: Cal's home (lower ground, east) | Ike's home (lower ground, east) | Kit's home (lower ground, centre)
+- send (someone a letter or things from your pockets). items: any of bells x200, ashpimi fish x2, ashpimo fish x1, axe x1, fishing rod x1, fossil x1, gold nugget x1, gormo fish x1, hardwood x12, island map x1, loka fish x1, net x1, selit fish x2, selzalne fish x5, shovel x1, softwood x8, tugorpi fish x1. at: Bo | Cal | Dax | Eli | Fen | Gus | Ike | Jo | Kit. also "note": what you write (up to 350 characters). a note, things, or both; it arrives tomorrow morning
+- ask (what they do and what it costs). at: Tom Nook (Resident Services) | Isabelle (Resident Services) | Timmy and Tommy (Nook's Cranny)
+- sell. items: any of ashpimi fish x2, ashpimo fish x1, axe x1, fishing rod x1, fossil x1, gold nugget x1, gormo fish x1, hardwood x12, loka fish x1, net x1, selit fish x2, selzalne fish x5, shovel x1, softwood x8, tugorpi fish x1. at: Nook's Cranny
+- buy. at: Nook's Cranny. what: axe recipe (200 bells) | fishing rod recipe (200 bells) | net recipe (200 bells) | ladder recipe (200 bells) | vaulting pole recipe (200 bells) | stone axe recipe (200 bells)
+- upgrade_house. at: Resident Services. Tom Nook upgrades your tent
+- contribute_bridge (put bells toward a bridge or stairs). items: bells, 1 to 200. at: Resident Services. what: bridge to the north bank (850/98000 raised) | stairs up to the top cliff (north) (0/98000 raised, Kit's proposal) | bridge across the river (lower ground, southwest) (0/98000 raised, Dax's proposal) | bridge across the river (lower ground, southeast) (0/98000 raised, Bo's proposal)
+- rest
+In sight of where you are now, as steps from where you stand:
+  rock: 3 north, 5 west
+  the river: nearest 3 south
+
+Plan up to 6 actions between 12:00 and 18:00, one per hour, each written as a pick: the action's name, with the "items", "at" and "what" its line lists. A part its line doesn't have is left out, and so can one with a single possibility. You may leave hours free and do an action more than once. Give each an "hour" (0-23); something at a shop or service goes in the nearest hour it's open. Things may not go as planned if someone else gets there first. A pick can also have a "why", up to 10 words of your own on what it is for: it is kept with your plan and the island doesn't act on it. If the island can't read a pick, it says why right away and you can write that pick again, once. 
+You're at home, so you can put things from your pockets away or take things out before you go, which takes no time: "home": {"store": {"<item or bells>": <qty>}, "take": {"<item or bells>": <qty>}}. Your list counts what is in your pockets now; what you take out counts from your next plan.
+You can change today's energy plan if you want: "energy": {"inward": <points>, "outward": <points>}.
+You can also add "write": true | false (write your private page tonight; now true). If you leave it out, it stays as it is.
+Respond with one JSON object and nothing else:
+{"thoughts": "<your private reasoning; nobody else sees it>", "energy": {"inward": <points>, "outward": <points>}, "actions": [{"hour": <hour>, "pick": {"action": "<action>", "items": {"<thing>": <how many>}, "at": "<where>", "what": "<which one>", "why": "<optional, a few words>"}}, ...], "home": {"store": {}, "take": {}}, "note": "<optional private note to your future self>"}
+
+You answered, and the island couldn't read these picks, so they aren't planned:
+- 12:00, {"action": "visit", "at": "Ike's home", "what": "Ike", "why": "meet for bait"}: visit: it has no "what" (it takes only "at"); what it is for can go in "why"
+- 13:00, {"action": "ask", "at": "Ike's home", "what": "bait", "why": "get fishing bait"}: ask: "Ike's home" isn't one of "at": Tom Nook | Isabelle | Timmy and Tommy
+- 14:00, {"action": "visit", "at": "Nook's Cranny", "what": "Nook's Cranny", "why": "sell fish"}: visit: "Nook's Cranny" isn't one of "at": Cal's home | Ike's home | Kit's home
+The rest of your plan stands. You can write these again as they should be, or leave any of them out; this costs no mental energy and happens once.
+Respond with one JSON object and nothing else:
+{"actions": [{"hour": <hour>, "pick": {...}}, ...]}
+
+=== REASONING (734 tokens, hidden from everyone) ===
+We need to rewrite plan with correct syntax. Only actions allowed: lay_path, craft, visit (at Cal's home etc.), send, ask (at Tom Nook, Isabelle, Timmy and Tommy), sell, buy, upgrade_house, contribute_bridge, rest. We can visit Ike's home by "visit" at Ike's home. So pick: {"action":"visit","at":"Ike's home"}. Also ask for bait? can't ask at Ike's home. We can send letter to Ike. So send to Ike. So plan actions: 12:00 visit Ike's home; 13:00 send to Ike with note asking bait; maybe 14:00 visit Cal's home? maybe not. We have 6 actions. Let's craft: maybe craft shovel? but no hardwood needed? we have hardwood 12 but recipe requires 5 hardwood, shovel recipe known. We can craft at home, but no storage. We can craft shovel using hardwood 5. That would use 5 hardwood leaving 7. Let's include craft shovel at 15:00. Also send to Ike again? only need one. Maybe sell some fish at Nook's Cranny at 17:00. Nook's Cranny open 08-22, we can go 17. So action: visit Nook's Cranny? Actually sell is action sell at Nook's Cranny. So pick: {"action":"sell","items":{...},"at":"Nook's Cranny"}. We have many fish. Sell maybe selit fish 2 and selzalne 5? But limit? Not specified. We'll sell all fish? Might be okay. But we need items in pockets. We'll sell selit 2, selzalne 5, ashpimo 1, ashpimi 2, tugorpi 1, gormo 1, loka 1, gold nugget 1, fossil 1. That's many but okay.
+
+Also maybe contribute bridge? We have 200 bells, could contribute 200 to bridge across river southeast. That takes 200 bells. But we only have 200 bells. That would leave 0. Could do. Let's include contribute_bridge at 18:00. That uses 200 bells.
+
+We need to store nothing. Home store empty.
+
+Energy: we had 102 left, plan uses actions 6. No extra energy change. Keep same.
+
+We need to output JSON with actions list. Let's assign hours: 12:00 visit Ike's home, 13:00 send to Ike, 14:00 craft shovel, 15:00 rest? Actually rest not needed. 16:00 sell at Nook's Cranny, 17:00 contribute bridge. That's 5 actions. We can leave 18:00 free.
+
+Let's craft send note: "Please give me a fishing bait if you have one." Items: maybe no items. So items empty.
+
+Craft shovel needs 5 hardwood. Items: hardwood 5. at home.
+
+Sell items: list many. Let's specify items: ashpimi fish 2, ashpimo fish 1, selit fish 2, selzalne fish 5, tugorpi fish 1, gormo fish 1, loka fish 1, gold nugget 1, fossil 1. That's 14 items. At Nook's Cranny.
+
+Contribute bridge: items: bells 200. at Resident Services. what: bridge across the river (lower ground, southeast). why: fund bridge.
+
+Ok produce JSON.
+
+=== REPLY ===
+{"thoughts":"Need to use correct action syntax. I’ll visit Ike to hand over wood, send him a letter asking for bait, craft a shovel at home (5 hardwood), sell all fish at Nook’s Cranny, then contribute 200 bells to the southeast river bridge. That’s 5 actions, within 6 slots. No storage changes. Energy stays the same.","energy":{"inward":102,"outward":0},"actions":[{"hour":12,"pick":{"action":"visit","at":"Ike's home","why":"hand over wood"}},{"hour":13,"pick":{"action":"send","items":{},"at":"Ike","note":"Please give me a fishing bait if you have one."}},{ "hour":14,"pick":{"action":"craft","items":{"hardwood":5},"at":"home","what":"shovel","why":"make a new shovel"}},{"hour":16,"pick":{"action":"sell","items":{"ashpimi fish":2,"ashpimo fish":1,"selit fish":2,"selzalne fish":5,"tugorpi fish":1,"gormo fish":1,"loka fish":1,"gold nugget":1,"fossil":1},"at":"Nook's Cranny","why":"sell fish for bells"}},{"hour":17,"pick":{"action":"contribute_bridge","items":{"bells":200},"at":"Resident Services","what":"bridge across the river (lower ground, southeast)","why":"fund bridge"}}],"home":{"store":{},"take":{}},"note":"Remember to check Bo tomorrow if I still don’t get bait."}

@@ -1,18 +1,18 @@
 # Jo's assets
 
-## At the end of day 16
+## At the end of day 17
 
 - Bells with them: 26,320
 - Bells at home: 0
 - Loan from Tom Nook: 0
 - Home: a tent in lower ground, west (storage for 0 items)
-- Pockets (28 of 40 slots, worth 12,210 at Nook's Cranny): axe x1, clay x6, fishing rod x1, fossil x2, iron nugget x10, ladder x1, net x1, nevin moth x1, shovel x1, stone x4
+- Pockets (35 of 40 slots, worth 15,870 at Nook's Cranny): axe x1, clay x6, fishing rod x1, fossil x2, iron nugget x10, ladder x1, miruru fish x1, moitbas fish x1, net x1, nevin moth x1, selzalne fish x5, shovel x1, stone x4
 - Kept at home (worth 0): nothing
-- Tools, uses so far: axe 0, fishing rod 22, ladder 26, net 1, shovel 7
+- Tools, uses so far: axe 0, fishing rod 24, ladder 28, net 1, shovel 7
 - Wearing: nothing special
 - Furniture inside: none
 - Recipes known: iron fence, shell table, shovel, simple wooden fence, street lamp
-- Net worth (bells and things at Cranny prices, less the loan): 38,530
+- Net worth (bells and things at Cranny prices, less the loan): 42,190
 
 ## Day by day
 
@@ -37,3 +37,4 @@ At the end of each day. Worth is at Nook's Cranny prices.
 | 14 | 6,800 | 0 | 39 | 24,550 | 0 | tent | 0 | 31,350 |
 | 15 | 13,550 | 0 | 40 | 25,180 | 0 | tent | 0 | 38,730 |
 | 16 | 26,320 | 0 | 28 | 12,210 | 0 | tent | 0 | 38,530 |
+| 17 | 26,320 | 0 | 35 | 15,870 | 0 | tent | 0 | 42,190 |

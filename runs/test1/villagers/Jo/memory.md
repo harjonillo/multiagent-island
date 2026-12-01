@@ -1,4 +1,4 @@
-# Jo's memory, waking on day 17
+# Jo's memory, waking on day 18
 
 Everything they carry from earlier days into their prompts. Whatever isn't here is gone for them, unless someone tells them or they see it again.
 
@@ -13,26 +13,23 @@ Morning gold from rock 1 was a good start, but the real haul came from that mass
 
 From prompt version 20 nothing is forgotten. Everything they lived through is kept, and each prompt shows the few records closest to the situation in it (up to 8 in plans, the plaza and conversations, 4 in quick decisions, 10 at night), weighed by how recent they are. What they chose to hold on to at night counts 2 times as much, and fades more slowly each time they come back to it. So there is no fixed list here: the `recall` events in events.jsonl say what came to mind for each prompt.
 
-Kept so far: 223 things that happened, 102 pieces of conversations, 98 notes and 18 pieces of nightly pages, from days 0 to 16.
+Kept so far: 234 things that happened, 109 pieces of conversations, 103 notes and 18 pieces of nightly pages, from days 0 to 17.
 
 ### What they chose to hold on to
 
 | from day | memory | times held | recency now |
 |---|---|---|---|
-| 12 | Cal only nodded, no talk. | 1 | 0.29 |
-| 12 | I caught a gorpika and extra moitbas. | 1 | 0.29 |
-| 12 | Ari needs bait tomorrow. | 1 | 0.29 |
-| 15 | Lovin fish added to my stash. | 1 | 0.61 |
-| 15 | No trade with Ari; he just nodded. | 1 | 0.61 |
-| 15 | Dax still missing, leave stone, no answer. | 1 | 0.61 |
+| 12 | Cal only nodded, no talk. | 1 | 0.22 |
+| 12 | I caught a gorpika and extra moitbas. | 1 | 0.22 |
+| 12 | Ari needs bait tomorrow. | 1 | 0.22 |
+| 15 | Lovin fish added to my stash. | 1 | 0.47 |
+| 15 | No trade with Ari; he just nodded. | 1 | 0.47 |
+| 15 | Dax still missing, leave stone, no answer. | 1 | 0.47 |
 
 ## Notes from the last 2 days
 
 What they jotted down in plans, conversations and at the plaza.
 
-- (day 15) Ask Dax for wood, buy bait, rest.
-- (day 15) Offer bait to keep trade going.
-- (day 15) Keep stones for bridge. Ask Dax again tomorrow if he finds a rock.
 - (day 16) Remember to ask Dax for a rock tomorrow if he finds one.
 - (day 16) Remember to ask Dax for a rock tomorrow.
 - (day 16) Remember to keep stones handy for bridge.
@@ -40,19 +37,28 @@ What they jotted down in plans, conversations and at the plaza.
 - (day 16) Remember to fish tomorrow to get bait.
 - (day 16) Remember to fish tomorrow for bait. Keep stones for bridge.
 - (day 16) Remember to follow up tomorrow if no rock.
+- (day 17) If Dax has no rock, ask again tomorrow. Keep stones handy.
+- (day 17) Got a stone from Fen, keep stones for bridge.
+- (day 17) Ask Fen for selit today. If he has, maybe trade stone later.
+- (day 17) Remember to get selit from someone else tomorrow. Maybe from Kit or Dax if they have.
+- (day 17) Remember to keep stones handy for the bridge and try to fish tomorrow for bait.
 
-## Yesterday (day 16)
+## Yesterday (day 17)
 
 What happened to them, as their first plan of the day lists it.
 
-- 05:00 in your plan, ask: you have no what in your pockets, so it wasn't planned
-- 08:00 sold selit fish x1, loka fish x1, lovin fish x1, gorpika fish x1, moitbas fish x3, tugorpi fish x2, miruru fish x3 at Nook's Cranny for 12970 bells (also nearby: Kit)
-- 08:00 ran into Kit at Nook's Cranny: Kit said "Hey Jo, got a sec?"; you said "Sure, what do you need?"; Kit said "Thanks again for the selit! Do you have any fishing bait I could trade for?" [Kit asked you for 1 fishing bait]; you said "Sure, I could use a fishing bait. Got any to spare?" [you asked Kit for 1 fishing bait]; Kit said "Hey Jo, could I swap a selit for your bait?" [Kit's offer: Kit gives you 1 selit fish, you give Kit 1 fishing bait]; you said "Sorry, I’ve run out of bait."; Kit said "Thanks, Jo. I can trade a selzalne fish for your bait, if you still need it."; you said "Sorry, I still have none." [you asked Kit for 1 fishing bait]; Kit said "" [Kit asked you for 1 fishing bait]; you said "Sorry, I’m out of bait right now."; Kit said "Sorry, I'll keep looking for bait. Thanks anyway." [then you went your ways]
-- 09:00 bought the shovel recipe card for 200 bells; learned the shovel recipe (needs hardwood x5)
-- 11:00 walked over to Dax's home
-- 11:00 inside Dax's home: not much furniture yet
-- 11:00 visited Dax at home: you said "Hey Dax, I’ve got a stone if you need it. Can you spare a rock for the bridge?" [you asked Dax for 1 stone]; Dax said "" [just nodded (too tired to talk)]
+- 07:00 looked for fish in the river, but there were no fish shadows in sight (also nearby: Fen)
+- 07:00 ran into Fen at the river: you said "Hey Fen, any chance you have some fishing bait?"; Fen said "Hey Jo, could I grab a selit fish? I need it for tomorrow."; you said "Hey Fen, here's a selit for you." [your offer: you give Fen 1 selit fish, Fen gives you 1 stone, but you had no selit fish, so there was no offer]; Fen said "Hey Jo, could I grab another selit fish? I need it for tomorrow." [Fen asked you for 1 selit fish]; you said "Hey Fen, do you have a selit fish I could trade for a stone?" [you asked Fen for 1 selit fish]; Fen said "Hey Jo, I can trade you a stone for a selit fish." [Fen's offer: Fen gives you 1 stone, you give Fen 1 selit fish]; you said "Thanks, Fen, but I’m out of selit right now."; Fen said "Thanks, Jo. Here’s a stone for a selit fish, if you find one." [Fen handed you 1 stone]
+- 08:00 sent Dax a parcel: 1 stone ("Hey Dax, could you spare a rock? I have a stone for you."); it arrives tomorrow morning
+- 09:00 walked over to Dax's home (also nearby: Fen)
+- 09:00 knocked at Dax's home, but nobody answered
+- 09:00 ran into Fen at Dax's home: you said "Hey Fen, got any selit fish to spare?"; Fen said "" [just nodded (too tired to talk)]
+- 10:00 fished for a small shadow in the pond: caught a moitbas fish
+- 10:00 spotted a large fish shadow in the pond (lower ground, southeast, near rock 1) and went after it at 11:00 instead of rest
+- 11:00 fished for a large shadow in the pond: caught a miruru fish
 - 12:00 too tired to plan, so you planned nothing new
+- 15:00 spotted a large fish shadow in the river (lower ground, south, near the plaza) and went after it at 16:00
+- 16:00 looked for fish in the river, but there were no fish shadows in sight
 - 19:00 too tired to plan, so you planned nothing new
 
 ## The last conversation with each villager
@@ -84,13 +90,10 @@ Shown to them when they meet that villager again (the latest lines; "you" is Jo)
 - **Jo:** Hey Dax, I’ve got a stone if you need it. Can you spare a rock for the bridge? [you asked Dax for 1 stone]
 - **Dax:**  [just nodded (too tired to talk)]
 
-### Fen (day 11, 07:00, at the rocks)
+### Fen (day 17, 09:00, at Dax's home)
 
-- **Fen:** Hey Jo, got any idea where I can find more bait or a map?
-- **Jo:** Hey Fen, here’s a selit fish for you. Good luck! [you handed Fen 1 selit fish]
-- **Fen:** Thanks, Jo! Got any bait to trade? [Fen asked you for 1 bait, but there's nothing called bait on this island]
-- **Jo:** Thanks! I’ll see if you have a rock I can take. [you asked Fen for 1 rock, but there's nothing called rock on this island]
-- **Fen:** Thanks, Jo! [then you went your ways]
+- **Jo:** Hey Fen, got any selit fish to spare?
+- **Fen:**  [just nodded (too tired to talk)]
 
 ### Gus (day 13, 12:00, at Ari's home)
 
@@ -154,10 +157,12 @@ Shown to them when they meet that villager ("you" is Jo).
 - day 6: Eli gave you 1 softwood
 - day 6: Eli gave you 1 selzalne fish, which you had asked for
 - day 11: Eli gave you 1 selit fish by parcel
+- day 17: Eli gave you 5 selzalne fish by parcel
 
 ### Fen
 
 - day 11: you gave Fen 1 selit fish
+- day 17: Fen gave you 1 stone
 
 ### Gus
 
@@ -191,3 +196,4 @@ axe 230, clay 70, fishing rod 160, fossil 400, gorpika fish 3120, iron nugget 57
 - Day 14: Didn't write (no energy left). Forgot: "Cal gave 2 softwood, I traded 1 selzalne."; "Dax still wants bait, I owe him one."; "Bridge still 2k.".
 - Day 15: Wrote the page. Held on to: "Lovin fish added to my stash."; "No trade with Ari; he just nodded."; "Dax still missing, leave stone, no answer.".
 - Day 16: Didn't write (no energy left).
+- Day 17: Didn't write (no energy left).

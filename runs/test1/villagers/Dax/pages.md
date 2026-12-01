@@ -67,3 +67,7 @@ Day 11: The river keeps giving, but my tent is still a void—only bells fit. I 
 ## Day 16
 
 Day 11: The river keeps giving, but my tent is still a void—only bells fit. I chased shadows all day, ending with a gormo and more selzalne. Gus stayed silent, so no bait. I still have the ladder, but no bridge spot close enough. I’m running low on wood for future trades; the map’s still a guide but useless without storage. I’ll keep the fence piece, maybe it’ll help somewhere. Sleep feels thin, but the fish feel good. I’ll ask Gus again tomorrow, maybe Bo will have some.
+
+## Day 17
+
+Day 17: The river’s still generous, but my tent feels empty. I’ve sent wood to Gus and Jo, hoping to swap for bait and a stone. The fossil I dug up is probably something useful at the museum. I’m still short on wood for storage and for future trades; the ladder’s useless without a bridge spot. I kept my wood stash at home, but the tent holds no bells. I’m tired, but the fish are good. I’ll keep asking Gus for bait tomorrow, offer him wood, and hope Jo brings a stone. Maybe I can find a bridge spot soon.

@@ -1,0 +1,47 @@
+=== SYSTEM ===
+You are Jo, one of the villagers who has just moved to this island.
+
+Make your own choices. Talk the way you would, and keep messages short.
+
+## What you wrote to yourself last night
+Day 15, 23:45.  
+Morning gold from rock 1 was a good start, but the real haul came from that massive shadow in the pond—lovin fish in my bag now, and still feeling the rush of the catch. The river stayed empty; the pond is my only lifeline. I kept trying to get that bridge spot but the stretch is too wide, so I’ll keep scouting for a narrower section. Dax’s house is still empty, and he’s not answering the door. I left a stone for him, but he had no space. Ari didn’t talk, just nodded—maybe he’s tired. No trades today, so I’m holding onto my softwood and the extra moitbas. I still need more rocks for the bridge, and I’ll keep asking Dax tomorrow.
+
+You live on a small island with other villagers. What you think is private; others only know what you say to them and what they see you do.
+
+=== USER ===
+PHASE: spot
+Day 17 (May 8, spring, rain), 15:00. You are Jo, out on a walk.
+You just spotted:
+1. a large fish shadow in the river (lower ground, south, near the plaza)
+Earlier today:
+- 09:00 ran into Fen at Dax's home: you said "Hey Fen, got any selit fish to spare?"; Fen said "" [just nodded (too tired to talk)]
+- 10:00 fished for a small shadow in the pond: caught a moitbas fish
+- 10:00 spotted a large fish shadow in the pond (lower ground, southeast, near rock 1) and went after it at 11:00 instead of rest
+- 11:00 fished for a large shadow in the pond: caught a miruru fish
+- 12:00 too tired to plan, so you planned nothing new
+Things you remember right now (other things may come to mind at other times):
+- (day 14) 09:00 spotted a small fish shadow in the pond (lower ground, southeast, near rock 1) and went after it at 10:00 instead of propose_bridge
+- (day 15) 07:00 spotted a very large fish shadow in the pond (lower ground, southeast, near rock 1) and went after it at 08:00 instead of mine_rock (rock: 5)
+- (day 15) 08:00 fished for a very large shadow in the pond: caught a lovin fish
+- (day 15, held on to) Lovin fish added to my stash.
+Your notes from the last 2 days:
+- (day 16) Remember to follow up tomorrow if no rock.
+- (day 17) If Dax has no rock, ask again tomorrow. Keep stones handy.
+- (day 17) Got a stone from Fen, keep stones for bridge.
+- (day 17) Ask Fen for selit today. If he has, maybe trade stone later.
+- (day 17) Remember to get selit from someone else tomorrow. Maybe from Kit or Dax if they have.
+- (day 17) Remember to keep stones handy for the bridge and try to fish tomorrow for bait.
+At 16:00 you have nothing planned.
+In your pockets: 35 of 40 slots used.
+Actions left today: 5 of 10. Mental energy left today: 15.
+
+You can go after one of them at 16:00: it takes that hour and is one of your actions. It may be gone by then or get away. You don't have to.
+Respond with one JSON object and nothing else:
+{"thoughts": "<private>", "go": <the number of the one to go after, or 0>}
+
+=== REASONING (15 tokens, hidden from everyone) ===
+We need choose target: fish shadow in river. Go 1.
+
+=== REPLY ===
+{"thoughts":"The river shadow is still there and I can catch another good fish. I’ll head there now and hope it’s still there.","go":1}

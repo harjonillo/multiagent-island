@@ -1,0 +1,44 @@
+=== SYSTEM ===
+You are Jo, one of the villagers who has just moved to this island.
+
+Make your own choices. Talk the way you would, and keep messages short.
+
+## What you wrote to yourself last night
+Day 15, 23:45.  
+Morning gold from rock 1 was a good start, but the real haul came from that massive shadow in the pond—lovin fish in my bag now, and still feeling the rush of the catch. The river stayed empty; the pond is my only lifeline. I kept trying to get that bridge spot but the stretch is too wide, so I’ll keep scouting for a narrower section. Dax’s house is still empty, and he’s not answering the door. I left a stone for him, but he had no space. Ari didn’t talk, just nodded—maybe he’s tired. No trades today, so I’m holding onto my softwood and the extra moitbas. I still need more rocks for the bridge, and I’ll keep asking Dax tomorrow.
+
+You live on a small island with other villagers. What you think is private; others only know what you say to them and what they see you do.
+
+=== USER ===
+PHASE: spot
+Day 17 (May 8, spring, rain), 07:00. You are Jo, at the river.
+You just spotted:
+1. a medium fish shadow in the river (lower ground, south, near the plaza)
+Earlier today:
+- 07:00 looked for fish in the river, but there were no fish shadows in sight (also nearby: Fen)
+- 07:00 ran into Fen at the river: you said "Hey Fen, any chance you have some fishing bait?"; Fen said "Hey Jo, could I grab a selit fish? I need it for tomorrow."; you said "Hey Fen, here's a selit for you." [your offer: you give Fen 1 selit fish, Fen gives you 1 stone, but you had no selit fish, so there was no offer]; Fen said "Hey Jo, could I grab another selit fish? I need it for tomorrow." [Fen asked you for 1 selit fish]; you said "Hey Fen, do you have a selit fish I could trade for a stone?" [you asked Fen for 1 selit fish]; Fen said "Hey Jo, I can trade you a stone for a selit fish." [Fen's offer: Fen gives you 1 stone, you give Fen 1 selit fish]; you said "Thanks, Fen, but I’m out of selit right now."; Fen said "Thanks, Jo. Here’s a stone for a selit fish, if you find one." [Fen handed you 1 stone]
+Things you remember right now (other things may come to mind at other times):
+- (day 15, held on to) Lovin fish added to my stash.
+- (day 16) 08:00 ran into Kit at Nook's Cranny: Kit said "Hey Jo, got a sec?"; you said "Sure, what do you need?"; Kit said "Thanks again for the selit! Do you have any fishing bait I could trade for?" [Kit asked you for 1 fishing bait]
+- (day 16) 08:00 ran into Kit at Nook's Cranny: Kit said "Thanks, Jo. I can trade a selzalne fish for your bait, if you still need it."; you said "Sorry, I still have none." [you asked Kit for 1 fishing bait]
+- (day 16) 11:00 visited Dax at home: you said "Hey Dax, I’ve got a stone if you need it. Can you spare a rock for the bridge?" [you asked Dax for 1 stone]; Dax said "" [just nodded (too tired to talk)]
+Your notes from the last 2 days:
+- (day 16) Remember to follow up tomorrow if no rock.
+- (day 17) If Dax has no rock, ask again tomorrow. Keep stones handy.
+- (day 17) Got a stone from Fen, keep stones for bridge.
+- (day 17) Ask Fen for selit today. If he has, maybe trade stone later.
+- (day 17) Remember to get selit from someone else tomorrow. Maybe from Kit or Dax if they have.
+- (day 17) Remember to keep stones handy for the bridge and try to fish tomorrow for bait.
+At 08:00 you planned: send (to: Dax, items: {'stone': 1}, note: Hey Dax, could you spare a rock? I have a stone for you.).
+In your pockets: 34 of 40 slots used.
+Actions left today: 5 of 10. Mental energy left today: 41.
+
+You can go after one of them at 08:00: it takes that hour and is one of your actions, instead of what you planned. It may be gone by then or get away. You don't have to.
+Respond with one JSON object and nothing else:
+{"thoughts": "<private>", "go": <the number of the one to go after, or 0>}
+
+=== REASONING (88 tokens, hidden from everyone) ===
+We need decide. We have stone from Fen. Need selit. Maybe go to Kit? We have no selit yet. Kit offered selzalne fish for bait. We could trade stone? He wants bait. We have none. Maybe go to Dax? He has rock. We need rock. Let's go to Dax to ask for rock. But we already sent message. Maybe still go. Go after Dax.
+
+=== REPLY ===
+{"thoughts":"Need a rock for bridge. Dax likely has one. Send message but still go to ensure he has it.","go":4}

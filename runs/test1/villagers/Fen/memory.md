@@ -1,4 +1,4 @@
-# Fen's memory, waking on day 17
+# Fen's memory, waking on day 18
 
 Everything they carry from earlier days into their prompts. Whatever isn't here is gone for them, unless someone tells them or they see it again.
 
@@ -24,61 +24,55 @@ The night feels quiet; I’ll keep the selit fish ready.
 
 From prompt version 20 nothing is forgotten. Everything they lived through is kept, and each prompt shows the few records closest to the situation in it (up to 8 in plans, the plaza and conversations, 4 in quick decisions, 10 at night), weighed by how recent they are. What they chose to hold on to at night counts 2 times as much, and fades more slowly each time they come back to it. So there is no fixed list here: the `recall` events in events.jsonl say what came to mind for each prompt.
 
-Kept so far: 260 things that happened, 68 pieces of conversations, 79 notes and 23 pieces of nightly pages, from days 0 to 16.
+Kept so far: 272 things that happened, 76 pieces of conversations, 84 notes and 23 pieces of nightly pages, from days 0 to 17.
 
 ### What they chose to hold on to
 
 | from day | memory | times held | recency now |
 |---|---|---|---|
-| 15 | Dax: map, no answer today. | 1 | 0.61 |
-| 15 | Cal: ladder, maybe selit trade. | 1 | 0.61 |
-| 15 | Selit fish 2, selzalne 1 still handy. | 1 | 0.61 |
+| 15 | Dax: map, no answer today. | 1 | 0.47 |
+| 15 | Cal: ladder, maybe selit trade. | 1 | 0.47 |
+| 15 | Selit fish 2, selzalne 1 still handy. | 1 | 0.47 |
 
 ## Notes from the last 2 days
 
 What they jotted down in plans, conversations and at the plaza.
 
-- (day 15) Remember to ask Cal again tomorrow for ladder; maybe trade selit fish for it.
-- (day 15) Ask Dax for map, trade selit fish if he has.
-- (day 15) Keep an eye on Kit for future trades, maybe I’ll need his ladder later.
-- (day 15) Remember to ask Dax for the map tomorrow. Also keep selit fish handy for Cal. Stay alert for Cal’s ladder. Keep an eye on the bridge proposals.
 - (day 16) If Dax still says no map, maybe try Cal tomorrow. Also keep an eye on the bridge proposals.
 - (day 16) If denied, try Cal tomorrow.
 - (day 16) Keep selit for bait
 - (day 16) Keep track of how many selit fish I have after this trade.
+- (day 17) Keep selit fish in pocket for Cal trade tomorrow.
+- (day 17) Remember to thank him later.
+- (day 17) Remember to trade selit for ladder with Cal tomorrow.
+- (day 17) Get selit for Cal tomorrow
+- (day 17) Keep a stone handy for future trades.
 
-## Yesterday (day 16)
+## Yesterday (day 17)
 
 What happened to them, as their first plan of the day lists it.
 
-- 07:00 sent Cal a parcel: 1 selit fish ("Could you spare a ladder?"); it arrives tomorrow morning
-- 08:00 sent Dax a parcel: 1 selit fish ("Any chance you have an island map?"); it arrives tomorrow morning
-- 09:00 looked around but saw no fossil dig spots there
-- 10:00 fished for a medium shadow in the river: it got away
-- 10:00 spotted a very large fish shadow in the river (lower ground, south, near the plaza) and went after it at 11:00 instead of rest
-- 11:00 fished for a small shadow in the river: caught an ashpimi fish
-- 12:00 fished for a small shadow in the river: it got away
-- 13:00 walked over to Dax's home
-- 13:00 inside Dax's home: not much furniture yet
-- 13:00 visited Dax at home: you said "Hey Dax, any chance you’ve got a map?" [your offer: you give Dax 1 selit fish, Dax gives you 1 island map, but you had no selit fish, so there was no offer]; Dax said "" [just nodded (too tired to talk)]
-- 14:00 looked for fish in the river, but there were no fish shadows in sight (also nearby: Bo)
-- 14:00 ran into Bo at the river: you said "Hey Bo, you seen any selit fish around?"; Bo said "Hey Fen, got any selit fish? I can trade you a wood for one." [Bo's offer: Bo gives you 1 wood, you give Bo 1 selit fish]; you said "Sure, I’ll trade you my selzalne for a wood." [your offer: you give Bo 1 selzalne fish, Bo gives you 1 wood]; Bo said "Sure, I'll take that." [Bo accepted: you gave Bo 1 selzalne fish, Bo gave you 1 wood]; you said "Hey Bo, got any selit fish around? I could trade a wood if you need it." [you asked Bo for 1 selit fish]; Bo said "Sure thing, here’s a selit fish for a wood." [Bo's offer: Bo gives you 1 selit fish, you give Bo 1 wood]; you said "" [just nodded (too tired to talk)]
-- 16:00 rested
-- 17:00 looked for fish in the river, but there were no fish shadows in sight (also nearby: Jo)
+- 05:00 in your plan, send: you have no selit fish in your pockets; for this you carry ashpimi fish x2, ashpimo fish x1, axe x1, clay x4, fishing rod x1, gold nugget x1, gormo fish x1, hardwood x1, iron nugget x1, island map x3, kalo fish x1, loka fish x2, net x1, nevin moth x1, sello beetle x1, shovel x2, simple wooden fence x3, softwood x5, stone x2, tubas fish x1, wood x3, so it wasn't planned
+- 07:00 looked for fish in the river, but there were no fish shadows in sight (also nearby: Jo)
+- 07:00 ran into Jo at the river: Jo said "Hey Fen, any chance you have some fishing bait?"; you said "Hey Jo, could I grab a selit fish? I need it for tomorrow."; Jo said "Hey Fen, here's a selit for you." [Jo's offer: Jo gives you 1 selit fish, you give Jo 1 stone, but Jo had no selit fish, so there was no offer]; you said "Hey Jo, could I grab another selit fish? I need it for tomorrow." [you asked Jo for 1 selit fish]; Jo said "Hey Fen, do you have a selit fish I could trade for a stone?" [Jo asked you for 1 selit fish]; you said "Hey Jo, I can trade you a stone for a selit fish." [your offer: you give Jo 1 stone, Jo gives you 1 selit fish]; Jo said "Thanks, Fen, but I’m out of selit right now."; you said "Thanks, Jo. Here’s a stone for a selit fish, if you find one." [you handed Jo 1 stone]
+- 07:00 spotted a medium fish shadow in the river (lower ground, south, near the plaza) and went after it at 08:00
+- 08:00 looked for fish in the river, but there were no fish shadows in sight
+- 09:00 walked over to Dax's home (also nearby: Jo)
+- 09:00 knocked at Dax's home, but nobody answered
+- 09:00 ran into Jo at Dax's home: Jo said "Hey Fen, got any selit fish to spare?"; you said "" [just nodded (too tired to talk)]
+- 10:00 fished for a small shadow in the river: caught an ashpimi fish
+- 11:00 rested
+- 12:00 too tired to plan, so you planned nothing new
+- 13:00 Bo visited you at home: Bo said "Got a selit fish for a wood?" [Bo's offer: Bo gives you 1 selit fish, you give Bo 1 wood]; you said "" [just nodded (too tired to talk)]
 - 19:00 too tired to plan, so you planned nothing new
 
 ## The last conversation with each villager
 
 Shown to them when they meet that villager again (the latest lines; "you" is Fen).
 
-### Bo (day 16, 14:00, at the river)
+### Bo (day 17, 13:00, at Fen's home)
 
-- **Fen:** Hey Bo, you seen any selit fish around?
-- **Bo:** Hey Fen, got any selit fish? I can trade you a wood for one. [Bo's offer: Bo gives you 1 wood, you give Bo 1 selit fish]
-- **Fen:** Sure, I’ll trade you my selzalne for a wood. [your offer: you give Bo 1 selzalne fish, Bo gives you 1 wood]
-- **Bo:** Sure, I'll take that. [Bo accepted: you gave Bo 1 selzalne fish, Bo gave you 1 wood]
-- **Fen:** Hey Bo, got any selit fish around? I could trade a wood if you need it. [you asked Bo for 1 selit fish]
-- **Bo:** Sure thing, here’s a selit fish for a wood. [Bo's offer: Bo gives you 1 selit fish, you give Bo 1 wood]
+- **Bo:** Got a selit fish for a wood? [Bo's offer: Bo gives you 1 selit fish, you give Bo 1 wood]
 - **Fen:**  [just nodded (too tired to talk)]
 
 ### Cal (day 14, 08:00, at Fen's home)
@@ -100,13 +94,10 @@ Shown to them when they meet that villager again (the latest lines; "you" is Fen
 - **Fen:** Hey Gus, got a minute? I’m looking for a ladder and maybe some selit fish if you’ve got any spare.
 - **Gus:**  [just nodded (too tired to talk)]
 
-### Jo (day 11, 07:00, at the rocks)
+### Jo (day 17, 09:00, at Dax's home)
 
-- **Fen:** Hey Jo, got any idea where I can find more bait or a map?
-- **Jo:** Hey Fen, here’s a selit fish for you. Good luck! [Jo handed you 1 selit fish]
-- **Fen:** Thanks, Jo! Got any bait to trade? [you asked Jo for 1 bait, but there's nothing called bait on this island]
-- **Jo:** Thanks! I’ll see if you have a rock I can take. [Jo asked you for 1 rock, but there's nothing called rock on this island]
-- **Fen:** Thanks, Jo! [then you went your ways]
+- **Jo:** Hey Fen, got any selit fish to spare?
+- **Fen:**  [just nodded (too tired to talk)]
 
 ### Kit (day 15, 16:00, at Fen's home)
 
@@ -156,6 +147,7 @@ Shown to them when they meet that villager ("you" is Fen).
 ### Jo
 
 - day 11: Jo gave you 1 selit fish
+- day 17: you gave Jo 1 stone
 
 ### Kit
 
@@ -188,3 +180,4 @@ axe 230, fishing rod 160, hardwood 90, ladder 570, net 180, selzalne fish 660, s
 - Day 14: Didn't write (no energy left).
 - Day 15: Wrote the page. Held on to: "Dax: map, no answer today."; "Cal: ladder, maybe selit trade."; "Selit fish 2, selzalne 1 still handy.".
 - Day 16: Didn't write (no energy left).
+- Day 17: Didn't write (no energy left).

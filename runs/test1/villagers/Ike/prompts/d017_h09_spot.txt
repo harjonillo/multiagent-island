@@ -1,0 +1,49 @@
+=== SYSTEM ===
+You are Ike, one of the villagers who has just moved to this island.
+
+Make your own choices. Talk the way you would, and keep messages short.
+
+## What you wrote to yourself last night
+Day 16, night.  
+Sun dipped, river hums. I cleared two stumps, sold wood, built fences.  
+Cal gave me a ladder for some wood—good trade.  
+Still short on fishing bait for Ari; hope we can swap soon.  
+Tools are fine, but my wood stash is low; will need another ladder trade next week.  
+The island feels steady, but I’m tired.
+
+You live on a small island with other villagers. What you think is private; others only know what you say to them and what they see you do.
+
+=== USER ===
+PHASE: spot
+Day 17 (May 8, spring, rain), 09:00. You are Ike, at the woods.
+You just spotted:
+1. a selashren moth on a stump (the middle cliff, northeast)
+Earlier today:
+- 07:00 sent Ari a parcel: 1 wood ("Hi Ari, here's 1 wood. Any bait you can spare?"); it arrives tomorrow morning
+- 08:00 sent Bo a parcel: 1 wood ("Hey Bo, I need a ladder. Can I trade 1 wood for 1 ladder?"); it arrives tomorrow morning
+- 09:00 dug up a stump; the spot is clear now
+Things you remember right now (other things may come to mind at other times):
+- (day 15) 07:00 spotted an ashrumo moth on a rock (lower ground, southeast, near rock 6) and went after it at 08:00 instead of rest
+- (day 16) 08:00 dug up a stump; the spot is clear now
+- (day 16) 12:00 dug up a stump; the spot is clear now
+- (day 16, held on to) 19:00 made 5 fence pieces.
+Your notes from the last 2 days:
+- (day 15) Try to get bait from someone else tomorrow if Ari declines.
+- (day 16) Got bait, 10 wood left.
+- (day 16) Keep an eye on wood for ladder trade next week.
+- (day 16) Remember to ask Bo for a ladder tomorrow if wood runs low.
+- (day 16) Hope Cal accepts
+- (day 17) Keep an eye on wood for next ladder trade.
+At 10:00 you planned: rest.
+In your pockets: 38 of 40 slots used.
+Actions left today: 5 of 10. Mental energy left today: 126.
+
+You can go after one of them at 10:00: it takes that hour and is one of your actions, instead of what you planned. It may be gone by then or get away. You don't have to.
+Respond with one JSON object and nothing else:
+{"thoughts": "<private>", "go": <the number of the one to go after, or 0>}
+
+=== REASONING (60 tokens, hidden from everyone) ===
+We need to decide if to go after selashren moth. We have 5 actions left, but going would use one. We might want to get more wood? We already cleared stump. Maybe go after moth to get wood? But moth may give wood? Not clear. Probably skip.
+
+=== REPLY ===
+{"thoughts":"I’m already low on wood, but I have 5 actions left and a lot of inventory space. The moth might give me something useful, but I’m not sure it drops wood. I’ll just rest and maybe try another stump later. No need to risk it now.","go":0}

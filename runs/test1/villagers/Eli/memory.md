@@ -1,67 +1,74 @@
-# Eli's memory, waking on day 17
+# Eli's memory, waking on day 18
 
 Everything they carry from earlier days into their prompts. Whatever isn't here is gone for them, unless someone tells them or they see it again.
 
 ## The page
 
-Private and free-form; it replaces the one before and is in every prompt they get. Last written on the night of day 16.
+Private and free-form; it replaces the one before and is in every prompt they get. Last written on the night of day 17.
 
-Day 16.  
-Morning started with the plaza—post the same request, keep the offer steady. Sent Jo a parcel of selzalne; hope she opens it tomorrow. Rested at nine, but the selashren moth on the south stump had me chasing it instead of digging. Caught a few more moths, added to my stash. No fossil spots today, so I stuck to the plaza again at noon. Afternoon was quiet; just rest, ladder in my pack, no new plans. Evening left me exhausted, so I skipped the board. Bells are safe, tools still good. Still waiting on Jo for the log or pole, and a ladder might be handy for the river tomorrow.
+Day 17.  
+Morning: sent Jo two selit fish and a softwood, hoping she’ll reply with that log or pole. Dug a stump, cleared a spot. Rested through mid‑day, no fishing luck. Afternoon: posted again at the plaza, offering the same. Evening: went back to the plaza, posted the request with 2 selit fish + 1 softwood. Nothing else today—just waiting on Jo and the ladder for the river tomorrow. I feel the weight of the empty bell slot in my tent, but the tools are still good. The moths kept me busy for a bit, but I’m still focused on the log.
+
+I’ll keep the ladder in my pack. If Jo doesn’t come, maybe I’ll scout the river tomorrow.
 
 ## Things they remember
 
 From prompt version 20 nothing is forgotten. Everything they lived through is kept, and each prompt shows the few records closest to the situation in it (up to 8 in plans, the plaza and conversations, 4 in quick decisions, 10 at night), weighed by how recent they are. What they chose to hold on to at night counts 2 times as much, and fades more slowly each time they come back to it. So there is no fixed list here: the `recall` events in events.jsonl say what came to mind for each prompt.
 
-Kept so far: 230 things that happened, 27 pieces of conversations, 82 notes and 42 pieces of nightly pages, from days 0 to 16.
+Kept so far: 243 things that happened, 27 pieces of conversations, 87 notes and 46 pieces of nightly pages, from days 0 to 17.
 
 ### What they chose to hold on to
 
 | from day | memory | times held | recency now |
 |---|---|---|---|
-| 8 | No trades today | 3 | 0.88 |
-| 10 | Still need Jo’s log or vaulting pole. | 2 | 0.61 |
-| 11 | No log yet, but Jo still a mystery | 1 | 0.22 |
-| 11 | Tools: shovel 30, axe 27, rod 17, net 29, ladder 30 | 1 | 0.22 |
-| 13 | No bridge found | 1 | 0.37 |
-| 13 | Jo’s silence continues | 1 | 0.37 |
-| 14 | Rod almost broken. | 1 | 0.47 |
-| 14 | Still no Jo log. | 1 | 0.47 |
-| 14 | Selzalne + ashpimi haul. | 2 | 0.88 |
-| 15 | Rod broken, fossil found | 1 | 0.61 |
-| 15 | Need Jo’s log or pole tomorrow. | 1 | 0.61 |
-| 15 | 07:00 spotted a medium fish shadow in the river (lower ground, southwest) and went after it at 08:00 instead of fish (where: river) | 1 | 0.78 |
-| 16 | Need Jo’s log or vaulting pole tomorrow. | 1 | 0.78 |
+| 8 | No trades today | 3 | 0.83 |
+| 10 | Still need Jo’s log or vaulting pole. | 2 | 0.54 |
+| 11 | No log yet, but Jo still a mystery | 1 | 0.17 |
+| 11 | Tools: shovel 30, axe 27, rod 17, net 29, ladder 30 | 1 | 0.17 |
+| 13 | No bridge found | 1 | 0.29 |
+| 13 | Jo’s silence continues | 1 | 0.29 |
+| 14 | Rod almost broken. | 1 | 0.37 |
+| 14 | Still no Jo log. | 1 | 0.37 |
+| 14 | Selzalne + ashpimi haul. | 2 | 0.78 |
+| 15 | Rod broken, fossil found | 1 | 0.47 |
+| 15 | Need Jo’s log or pole tomorrow. | 1 | 0.47 |
+| 15 | 07:00 spotted a medium fish shadow in the river (lower ground, southwest) and went after it at 08:00 instead of fish (where: river) | 1 | 0.61 |
+| 16 | Need Jo’s log or vaulting pole tomorrow. | 1 | 0.61 |
+| 17 | Need Jo’s log or pole tomorrow. | 1 | 0.78 |
+| 17 | Bring ladder if river is steep. | 1 | 0.78 |
+| 17 | 100 bells spent, 0 left. | 1 | 0.78 |
 
 ## Notes from the last 2 days
 
 What they jotted down in plans, conversations and at the plaza.
 
-- (day 15) Remember to ask Jo tomorrow for the log or vaulting pole. Also plan to try beachcomb later if I find a bottle. Good day.
-- (day 15) Remember to ask Jo face‑to‑face tomorrow. Also keep an eye on the river for vaulting pole spots.
-- (day 15) Remember to ask Jo tomorrow for log or vaulting pole. Keep fishing for fish spots.
 - (day 16) Check Jo tomorrow face‑to‑face, maybe she’ll have something.
 - (day 16) Remember to bring the ladder tomorrow if needed.
 - (day 16) Tomorrow, check Jo in person for the log or pole. Maybe bring ladder if I need to reach the river.
 - (day 16) Keep an eye out for Jo tomorrow. Bring ladder if needed.
+- (day 17) Bring ladder tomorrow if river needs it.
+- (day 17) Tomorrow, go to Jo face‑to‑face. Bring ladder if river needs it.
+- (day 17) Remember to check Jo face‑to‑face tomorrow and bring ladder if river access is tough.
+- (day 17) Tomorrow go to Jo face‑to‑face, bring ladder.
+- (day 17) Remember to check Jo in person tomorrow and bring the ladder if the river is steep.
 
-## Yesterday (day 16)
+## Yesterday (day 17)
 
 What happened to them, as their first plan of the day lists it.
 
-- 07:00 went to the plaza
-- 07:00 posted on the board [b86]: "Eli: Need Jo’s log or a vaulting pole. Offer 1 selit fish and 1 softwood. Anyone"
-- 08:00 sent Jo a parcel: 5 selzalne fish ("Need vaulting pole or log."); it arrives tomorrow morning
+- 07:00 sent Jo a parcel: 2 selit fish, 3 softwood ("Need log or vaulting pole"); it arrives tomorrow morning
+- 08:00 dug up a stump; the spot is clear now
 - 09:00 rested
-- 09:00 spotted a selashren moth on a stump (lower ground, south, near the airport) and went after it at 10:00 instead of dig_stump
-- 10:00 went bug catching on the stumps: caught a selashren moth
-- 12:00 in your plan, send: "airport" isn't one of "at": Ari | Bo | Cal | Dax | Fen | Gus | Ike | Jo | Kit, so it wasn't planned
-- 12:00 went to the plaza
-- 14:00 looked around but saw no fossil dig spots there
+- 10:00 rested
+- 11:00 rested
+- 12:00 sent Jo a parcel: 100 bells ("Need log or vaulting pole. Bring ladder if needed."); it arrives tomorrow morning
+- 13:00 went to the plaza
+- 14:00 rested
 - 15:00 rested
 - 16:00 rested
-- 17:00 went to the plaza
-- 19:00 too tired to plan, so you planned nothing new
+- 17:00 rested
+- 21:00 went to the plaza
+- 21:00 posted on the board [b87]: "Eli: Need Jo’s log or a vaulting pole. Offer 2 selit fish + 1 softwood. Anyone?"
 
 ## The last conversation with each villager
 
@@ -109,6 +116,7 @@ Shown to them when they meet that villager ("you" is Eli).
 - day 6: you gave Jo 1 softwood
 - day 6: you gave Jo 1 selzalne fish, which they had asked for
 - day 11: you gave Jo 1 selit fish by parcel
+- day 17: you gave Jo 5 selzalne fish by parcel
 
 ## Prices they have seen
 
@@ -133,3 +141,4 @@ axe 230, fishing bait 75, fishing rod 160, hardwood 90, ladder 570, net 180, sel
 - Day 14: Wrote the page. Held on to: "Rod almost broken."; "Still no Jo log."; "Selzalne + ashpimi haul.".
 - Day 15: Wrote the page. Held on to: "Rod broken, fossil found"; "Need Jo’s log or pole tomorrow.". Came back to: "No trades today". Forgot: "Got a tubas fish."; "No trades today.".
 - Day 16: Wrote the page. Held on to: "07:00 spotted a medium fish shadow in the river (lower ground, southwest) and went after it at 08:00 instead of fish (where: river)"; "Need Jo’s log or vaulting pole tomorrow.". Came back to: "Selzalne + ashpimi haul.".
+- Day 17: Wrote the page. Held on to: "Need Jo’s log or pole tomorrow."; "Bring ladder if river is steep."; "100 bells spent, 0 left.".

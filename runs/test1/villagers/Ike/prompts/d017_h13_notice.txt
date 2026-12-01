@@ -1,0 +1,47 @@
+=== SYSTEM ===
+You are Ike, one of the villagers who has just moved to this island.
+
+Make your own choices. Talk the way you would, and keep messages short.
+
+## What you wrote to yourself last night
+Day 16, night.  
+Sun dipped, river hums. I cleared two stumps, sold wood, built fences.  
+Cal gave me a ladder for some wood—good trade.  
+Still short on fishing bait for Ari; hope we can swap soon.  
+Tools are fine, but my wood stash is low; will need another ladder trade next week.  
+The island feels steady, but I’m tired.
+
+You live on a small island with other villagers. What you think is private; others only know what you say to them and what they see you do.
+
+=== USER ===
+PHASE: notice
+Day 17 (May 8, spring, rain), 13:00. You are Ike, at the Nook's Cranny.
+Nearby: Kit.
+Earlier today:
+- 12:00 in your plan, visit: it has no "what" (it takes only "at"); what it is for can go in "why", so it wasn't planned
+- 12:00 walked over to Cal's home
+- 12:00 inside Cal's home: not much furniture yet
+- 12:00 visited Cal at home: you said "Hey Cal, can I swap this ladder for some wood?" [your offer: you give Cal 1 ladder, Cal gives you 3 wood]; Cal said "Sorry, no wood today."; you said "No worries, Cal. Catch up later." [then you went your ways]
+- 13:00 sold ladder x1 at Nook's Cranny for 570 bells (also nearby: Kit, Jo)
+Things you remember right now (other things may come to mind at other times):
+- (day 16) 21:00 ran into Cal out on a walk: Cal said "Hey Ike, how’s the day going?"; you said "Hey Cal, could you spare some wood?" [your offer: you give Cal 1 ladder, Cal gives you 3 wood]; Cal said "" [just nodded (too tired to talk)]
+- (day 16, held on to) 19:00 made 5 fence pieces.
+- (day 16, held on to) 14:00 sold 5 wood for 450 bells.
+- (day 16, held on to) 21:00 got ladder from Cal.
+Your notes from the last 2 days:
+- (day 16) Remember to ask Bo for a ladder tomorrow if wood runs low.
+- (day 16) Hope Cal accepts
+- (day 17) Keep an eye on wood for next ladder trade.
+- (day 17) After trade, wood 7, fence 6, ladder 0.
+- (day 17) Got 7 wood now. Keep an eye on wood for next ladder trade.
+- (day 17) Remember to ask about wood tomorrow when he's rested.
+Mental energy left today: 63 (about 17 for each thing you say). Your plan for today: inward 40 (spent 54: 14 more than planned, from your spare), outward 110 (spent 32), spare 0 (used 14).
+
+Do you want to go and talk to one of them? You can talk to one villager at a time, and you don't have to. Respond with one JSON object and nothing else:
+{"thoughts": "<private>", "approach": "<a name from Nearby, or empty>", "say": "<your opening line if you approach, or empty>"}
+
+=== REASONING (14 tokens, hidden from everyone) ===
+We should choose to talk to Kit maybe. We'll say hello.
+
+=== REPLY ===
+{"thoughts":"Need wood soon, maybe trade with Kit for a ladder?","approach":"Kit","say":"Hey Kit, got a minute?"}

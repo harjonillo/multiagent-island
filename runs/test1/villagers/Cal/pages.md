@@ -85,3 +85,8 @@ The bridge still feels like a stone’s throw away; 750/98000 bells is a long wa
 
 Day 15, 02 h.  
 The bridge still feels like a stone’s throw away; 750/98000 bells is a long way. I tried to stash my catch but my tent is a hole‑in‑the‑wall. Still no word from Dax—maybe he’s busy or the island’s quiet. I knocked at Ike and Kit, but they’re off. I offered Tom a house loan; maybe that’ll get him to help. I’m stuck with 100 bells, no new gear, and a full fishing net. My only plan: ask Dax for wood, trade selzalne for softwood, and see if anyone can swap a ladder for Fen. The island feels smaller each day.
+
+## Day 17
+
+Day 17, 23 h.  
+The pond’s big shadow still lures me, but my pockets are full and my tent is a hole in a wall. I finally met Ike – he offered a ladder for 3 wood, but I’m out of wood and still waiting on Fen’s reply. I sent him 3 softwood, hoping to trade for that ladder. Dax’s wood still missing, and the bridge feels farther each day. I’m running low on bells and tools, but the map is still useful. I’ll keep fishing for the lovin and moitbas, maybe get a good catch to trade. The island feels small, but I’m learning to move with it.

@@ -79,3 +79,10 @@ River’s hungry today. First bite at 07:00, an ashpimo—small but nice. Saw a 
 
 Day 16.  
 Morning started with the plaza—post the same request, keep the offer steady. Sent Jo a parcel of selzalne; hope she opens it tomorrow. Rested at nine, but the selashren moth on the south stump had me chasing it instead of digging. Caught a few more moths, added to my stash. No fossil spots today, so I stuck to the plaza again at noon. Afternoon was quiet; just rest, ladder in my pack, no new plans. Evening left me exhausted, so I skipped the board. Bells are safe, tools still good. Still waiting on Jo for the log or pole, and a ladder might be handy for the river tomorrow.
+
+## Day 17
+
+Day 17.  
+Morning: sent Jo two selit fish and a softwood, hoping she’ll reply with that log or pole. Dug a stump, cleared a spot. Rested through mid‑day, no fishing luck. Afternoon: posted again at the plaza, offering the same. Evening: went back to the plaza, posted the request with 2 selit fish + 1 softwood. Nothing else today—just waiting on Jo and the ladder for the river tomorrow. I feel the weight of the empty bell slot in my tent, but the tools are still good. The moths kept me busy for a bit, but I’m still focused on the log.
+
+I’ll keep the ladder in my pack. If Jo doesn’t come, maybe I’ll scout the river tomorrow.
